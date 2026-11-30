@@ -1,0 +1,8 @@
+﻿Part,V2 definition using scaled terms,−Gon,−Gall
+Online,Ron + 0.50 Fon − 0.80 Hon + 0.80 Gon,Remove 0.80 Gon,Remove 0.80 Gon
+Immediate,Rimmediate + 0.50 R30 − 0.80 Himmediate − 0.50 B,Unchanged,Remove −0.50 B
+Sustained,R60 + 1.20 R120 + 1.50 Rlate + 0.80 L − Hlate − 0.80 D,Unchanged,Unchanged
+Repeated bonus,"0.80(C + O − F), repeated input only",Unchanged,Remove whole bonus
+Physiology,0.30 Online + 0.30 Immediate + 0.40 Sustained + Repeated bonus,Same outer weights,Same outer weights
+Electrical utility,Physiology − 0.15 × scaled off-target-field penalty,Same field cost,Same field cost
+Remaining weights,No reweighting after deleting terms,No renormalization,No renormalization

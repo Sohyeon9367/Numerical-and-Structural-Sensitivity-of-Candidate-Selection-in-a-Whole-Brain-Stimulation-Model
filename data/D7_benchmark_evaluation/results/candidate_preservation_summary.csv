@@ -1,0 +1,4 @@
+endpoint,n,reference_best_included,both_reference_top2_included,mean_top2_recall,mean_shortlist_regret,max_shortlist_regret
+spectral,24,21,18,0.8125,0.0026209734453526007,0.04202682047828346
+locking_10,24,24,22,0.9583333333333334,0.0,0.0
+locking_40,24,24,24,1.0,0.0,0.0

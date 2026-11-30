@@ -1,0 +1,7 @@
+method,policy,sum,count
+common50_mean_log,Fast2,18,24
+common50_mean_log,Fast4,19,24
+common50_mean_log,Top2Ref2,19,24
+common50_normalized_mean,Fast2,18,24
+common50_normalized_mean,Fast4,18,24
+common50_normalized_mean,Top2Ref2,20,24

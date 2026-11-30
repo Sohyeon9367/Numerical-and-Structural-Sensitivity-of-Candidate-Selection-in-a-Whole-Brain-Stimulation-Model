@@ -1,0 +1,643 @@
+{
+  "version": "HBM-independent-extension-20261111-v1",
+  "base": {
+    "HC": {
+      "id": "HC_a-0.1500_b+0.2500_h1.00_r1.00",
+      "initialization_source": "c0373",
+      "nm": {
+        "tau_e": 0.016384436380320215,
+        "tau_i": 0.03377083169931005,
+        "w_ee": 10.400683909609496,
+        "w_ei": 9.204506189562517,
+        "w_ie": 13.35944320897166,
+        "w_ii": 1.0,
+        "input_e": 1.5,
+        "input_i": 0.3101805878998207,
+        "sigmoid_gain": 1.4912987757718053,
+        "sigmoid_theta": 2.2,
+        "coupling_scale": 0.654945157824198
+      },
+      "a": 0.0,
+      "b": 0.0,
+      "t": 0.0,
+      "noise_scale": 2.5187191120197774,
+      "spread_tau": 0.17994120980508205,
+      "spread_input": 0.1521324755367853,
+      "spread_noise": 0.2801437158469266,
+      "base_id": "HC_g2_05",
+      "family": "new_dual",
+      "alpha": 0.2722160307602496,
+      "isp": 0.0,
+      "rho": 0.15,
+      "noise_multiplier": 2.0,
+      "ou_amp": 0.0,
+      "ou_tau_ms": 100.0,
+      "spread_ou": 0.0,
+      "fast_fraction": 0.7794851397024791,
+      "cross_fraction": 0.17885297016674334,
+      "tau_homeostasis": 2.0,
+      "slow_scale": 3.8595018900856903,
+      "fast_i_ratio": 1.5619740238092468,
+      "cross_inhibition": 0.00947850723988729,
+      "fast_input_shift": -0.21540103259307009,
+      "exc_to_inh": 1.0,
+      "direct_a": -0.15,
+      "direct_b": 0.25,
+      "legacy_id": "direct_a-0.1500_b+0.2500",
+      "fast_inhibition_scale": 1,
+      "fast_ratio_multiplier": 1
+    },
+    "AD": {
+      "id": "AD_a+0.0000_b+0.0000_h1.00_r1.00",
+      "initialization_source": "c0373",
+      "nm": {
+        "tau_e": 0.016384436380320215,
+        "tau_i": 0.03377083169931005,
+        "w_ee": 10.400683909609496,
+        "w_ei": 9.204506189562517,
+        "w_ie": 13.35944320897166,
+        "w_ii": 1.0,
+        "input_e": 1.5,
+        "input_i": 0.3101805878998207,
+        "sigmoid_gain": 1.4912987757718053,
+        "sigmoid_theta": 2.2,
+        "coupling_scale": 0.654945157824198
+      },
+      "a": 0.0,
+      "b": 0.0,
+      "t": 0.0,
+      "noise_scale": 2.5187191120197774,
+      "spread_tau": 0.17994120980508205,
+      "spread_input": 0.1521324755367853,
+      "spread_noise": 0.2801437158469266,
+      "base_id": "HC_g2_05",
+      "family": "new_dual",
+      "alpha": 0.2722160307602496,
+      "isp": 0.0,
+      "rho": 0.15,
+      "noise_multiplier": 2.0,
+      "ou_amp": 0.0,
+      "ou_tau_ms": 100.0,
+      "spread_ou": 0.0,
+      "fast_fraction": 0.7794851397024791,
+      "cross_fraction": 0.17885297016674334,
+      "tau_homeostasis": 2.0,
+      "slow_scale": 3.8595018900856903,
+      "fast_i_ratio": 1.5619740238092468,
+      "cross_inhibition": 0.00947850723988729,
+      "fast_input_shift": -0.21540103259307009,
+      "exc_to_inh": 1.0,
+      "direct_a": 0.0,
+      "direct_b": 0.0,
+      "legacy_id": "direct_a+0.0000_b+0.0000",
+      "fast_inhibition_scale": 1,
+      "fast_ratio_multiplier": 1
+    }
+  },
+  "protocols": [
+    {
+      "id": "INPUT_adf71acd0dd5__single_60s",
+      "scenario": "sham_no_input",
+      "kind": "sham",
+      "current_mA": 0.0,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": "sham_single",
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_06992a870751__single_60s",
+      "scenario": "DLPFC_10Hz_control",
+      "kind": "tACS",
+      "current_mA": 1.0,
+      "frequency_hz": 10,
+      "polarity": 1.0,
+      "phase": 0.39269908169872414,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": "pcc_10_10",
+      "sensor_roi": "posterior"
+    },
+    {
+      "id": "INPUT_115630b2b183__single_60s",
+      "scenario": "right_DLPFC_anodal_Fp1_return",
+      "kind": "tDCS",
+      "current_mA": 0.5,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": "right_tdcs_05",
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_247fa7a41115__single_60s",
+      "scenario": "left_DLPFC_anodal_Fp2_return",
+      "kind": "tDCS",
+      "current_mA": 2.0,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_2eb348a0ebac__single_60s",
+      "scenario": "DLPFC_10Hz_control",
+      "kind": "tACS",
+      "current_mA": 2.0,
+      "frequency_hz": 10,
+      "polarity": 1.0,
+      "phase": 0.3926990816987241,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "posterior"
+    },
+    {
+      "id": "INPUT_54eb3d382e15__single_60s",
+      "scenario": "right_DLPFC_anodal_Fp1_return",
+      "kind": "tDCS",
+      "current_mA": 2.0,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_5e4acc0b046b__single_60s",
+      "scenario": "DLPFC_40Hz",
+      "kind": "tACS",
+      "current_mA": 2.0,
+      "frequency_hz": 40,
+      "polarity": 1.0,
+      "phase": 0.3926990816987241,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_6015aecbcb0d__single_60s",
+      "scenario": "DLPFC_40Hz",
+      "kind": "tACS",
+      "current_mA": 1.0,
+      "frequency_hz": 40,
+      "polarity": 1.0,
+      "phase": 0.3926990816987241,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_681e51a3e788__single_60s",
+      "scenario": "right_DLPFC_anodal_Fp1_return",
+      "kind": "tDCS",
+      "current_mA": 1.0,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_6f89ad1e6f78__single_60s",
+      "scenario": "left_DLPFC_anodal_Fp2_return",
+      "kind": "tDCS",
+      "current_mA": 0.5,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_7ac9990da817__single_60s",
+      "scenario": "visual_40Hz_occipital_PCC_precuneus",
+      "kind": "sensory",
+      "current_mA": 0.0,
+      "frequency_hz": 40,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "occipital"
+    },
+    {
+      "id": "INPUT_99e0186a5200__single_60s",
+      "scenario": "left_DLPFC_anodal_Fp2_return",
+      "kind": "tDCS",
+      "current_mA": 1.0,
+      "frequency_hz": 0,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_b88e224f623e__single_60s",
+      "scenario": "DLPFC_40Hz",
+      "kind": "tACS",
+      "current_mA": 0.5,
+      "frequency_hz": 40,
+      "polarity": 1.0,
+      "phase": 0.39269908169872414,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": "dlpfc_40_05",
+      "sensor_roi": "frontal"
+    },
+    {
+      "id": "INPUT_c6eacce762bc__single_60s",
+      "scenario": "visual_40Hz_occipital",
+      "kind": "sensory",
+      "current_mA": 0.0,
+      "frequency_hz": 40,
+      "polarity": 1.0,
+      "phase": 0.0,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "occipital"
+    },
+    {
+      "id": "INPUT_ee9c0709ed3a__single_60s",
+      "scenario": "DLPFC_10Hz_control",
+      "kind": "tACS",
+      "current_mA": 0.5,
+      "frequency_hz": 10,
+      "polarity": 1.0,
+      "phase": 0.3926990816987241,
+      "blocks": [
+        [
+          120.0,
+          180.0
+        ]
+      ],
+      "offset": 180.0,
+      "duration": 240.0,
+      "pattern": "single",
+      "schedule": "single_60s",
+      "sham_id": "INPUT_adf71acd0dd5__single_60s",
+      "scope": "core",
+      "reuse_protocol": null,
+      "sensor_roi": "posterior"
+    }
+  ],
+  "people": [
+    [
+      "HC",
+      0
+    ],
+    [
+      "HC",
+      2
+    ],
+    [
+      "HC",
+      3
+    ],
+    [
+      "HC",
+      4
+    ],
+    [
+      "HC",
+      5
+    ],
+    [
+      "HC",
+      6
+    ],
+    [
+      "MCI",
+      0
+    ],
+    [
+      "MCI",
+      1
+    ],
+    [
+      "MCI",
+      2
+    ],
+    [
+      "MCI",
+      3
+    ],
+    [
+      "MCI",
+      4
+    ],
+    [
+      "MCI",
+      6
+    ],
+    [
+      "mild_AD",
+      0
+    ],
+    [
+      "mild_AD",
+      1
+    ],
+    [
+      "mild_AD",
+      2
+    ],
+    [
+      "mild_AD",
+      3
+    ],
+    [
+      "mild_AD",
+      4
+    ],
+    [
+      "mild_AD",
+      5
+    ],
+    [
+      "moderate_AD",
+      0
+    ],
+    [
+      "moderate_AD",
+      1
+    ],
+    [
+      "moderate_AD",
+      2
+    ],
+    [
+      "moderate_AD",
+      3
+    ],
+    [
+      "moderate_AD",
+      4
+    ],
+    [
+      "moderate_AD",
+      5
+    ]
+  ],
+  "population_seed": 20261111,
+  "noise_seeds": [
+    2026111100,
+    2026111101,
+    2026111102,
+    2026111103,
+    2026111104,
+    2026111105,
+    2026111106,
+    2026111107,
+    2026111108,
+    2026111109,
+    2026111110,
+    2026111111
+  ],
+  "max_workers": 4,
+  "budget_hours": 72,
+  "screening_dt_ms": 0.5,
+  "reference_dt_ms": 0.25,
+  "diagnostic_dt_ms": 0.125,
+  "brownian_base_ms": 0.125,
+  "input": {
+    "k_tdcs": 0.06,
+    "k_tacs": 0.05,
+    "max_abs": 0.18,
+    "phase_clock": "continuous_since_onset",
+    "application": "additive to P inside both E sigmoids; I unchanged",
+    "aftereffect_memory": false,
+    "k_sensory": 0.08,
+    "sensory_personal_electrical_scale": false
+  },
+  "scope": "Later-planned numerical extension; 24 new virtual realizations; independent selection/evaluation banks; original 60s input pool only",
+  "mci_mapping": "direct0,0 provisional, no new independent calibration",
+  "screening": "Same dual population dynamics at 0.5ms versus 0.25ms; new numerical screening, not legacy single-pair surrogate validation",
+  "scoring": "Goal-specific paired target PLV within modality/frequency; separate signed HC log-theta/alpha proximity, no summed efficacy score or sustained-effect bonus. Old flawed v1 and corrected zero-anchored v2/ablation are explicitly comparators.",
+  "variants": [
+    "legacy",
+    "no_online_gamma",
+    "no_all_gamma"
+  ],
+  "inference": "Two people per group, AD one per severity: case diagnostics, no population CI or significance claims; MCI not clinically calibrated",
+  "gamma": "Legacy protocol composite = (power38-42 + power35-45 + occipital38-42 + posterior mean PLV)/4; PLV only in on windows. Also report raw power and edge-trimmed PLV separately.",
+  "limitations": [
+    "Six new synthetic realizations from the same model and template library; distinct from six development templates, not independent clinical validation or a globally unused-template test",
+    "Population and temporal noise seeds both change; their effects cannot be separately attributed in this comparison",
+    "MCI direct0,0 mapping remains provisional; AD one mild and one moderate; no population CI or significance claims",
+    "Synthetic sensory input .08*target*sin; no electrical field cost for sensory and no clinical safety gate",
+    "No learning/plasticity or aftereffect memory; no20minute validation in this batch",
+    "72h hard limit from preflight; no automatic restart or outcome-dependent parameter changes"
+  ],
+  "physical_aliases": {},
+  "ranking_alias_policy": "Report both labelled rank and primary unique-input rank; alias penalty differences are score priors, not brain response differences",
+  "analysis_windows": "Exclude 2s on/off edges; baseline62-117; post2-10/30-50/60-90/120-150/240-297; phase-local filter sensitivity for immediate post",
+  "normalization": "Byte-identical development frozen normalization, model-HC scalar and FC reference; no refit or reweighting on confirmation outcomes.",
+  "ranking_endpoints": "Unchanged goal-specific HC proximity and within modality/frequency paired target PLV; old v1 and corrected v2 gamma ablations are comparators.",
+  "unique_tasks": 1080,
+  "new_tasks": 1080,
+  "reused_tasks": 0,
+  "ranking": "Unchanged development ranking: average2noise repeats within each person then equal weight2persons/group. Full .5/.25ms paired comparison of42active candidates+3shams. Top1/Top2 recall, regret, score spread and measured workflow cost; descriptive, no invented pass threshold.",
+  "confirmation": {
+    "prepared_epoch": 1792634237.9204667,
+    "selection_rule": "First indices under fixed population seed, excluding development-six templates and within-confirmation template duplicates only; no response/latent-value filtering",
+    "person_selection": [
+      [
+        "HC",
+        0
+      ],
+      [
+        "HC",
+        1
+      ],
+      [
+        "MCI",
+        0
+      ],
+      [
+        "MCI",
+        1
+      ],
+      [
+        "mild_AD",
+        0
+      ],
+      [
+        "moderate_AD",
+        0
+      ]
+    ],
+    "population_seed": 20261022,
+    "noise_seeds": [
+      22261022,
+      22261023
+    ],
+    "primary_endpoints": [
+      "hc_proximity",
+      "target_plv"
+    ],
+    "primary_scope": "core_all HC proximity; core modality/frequency PLV",
+    "shortlist_size": 2,
+    "inference": "Descriptive confirmation conditional on frozen model; no re-selection of model/scoring and no new numerical success threshold"
+  }
+}

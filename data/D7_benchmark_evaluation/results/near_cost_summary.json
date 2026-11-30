@@ -1,0 +1,17 @@
+{
+  "mean": 0.0036950042770235603,
+  "CI95_low": -0.000392315373563378,
+  "CI95_high": 0.008779584304001699,
+  "n": 24,
+  "SD": 0.013242655646990105,
+  "median": 0.0,
+  "n_negative": 2,
+  "n_zero": 16,
+  "n_positive": 6,
+  "different_choices": 8,
+  "Fast3_worker_min": 3.833527354295836,
+  "Top2Ref2_worker_min": 3.8821099130923558,
+  "Ref2_worker_min": 4.779996577300694,
+  "Top2Ref2_cost_increment_vs_Fast3_percent": 1.2673069553573946,
+  "Top2Ref2_saving_vs_Ref2_percent": 18.784253287381702
+}

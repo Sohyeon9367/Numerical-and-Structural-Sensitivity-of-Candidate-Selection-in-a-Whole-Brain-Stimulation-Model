@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying Human Brain Mapping Technical Report."
+title: "Numerical and structural sensitivity of candidate selection in a whole-brain stimulation model"
+type: software
+authors:
+  - family-names: "Yoo"
+    given-names: "So-Hyeon"
+    affiliation: "Institute for Industrial Artificial Intelligence, Pusan National University"
+  - family-names: "Hoe"
+    given-names: "Hyang-Sook"
+license: MIT
+repository-code: "https://github.com/Sohyeon9367/Numerical-and-Structural-Sensitivity-of-Candidate-Selection-in-a-Whole-Brain-Stimulation-Model"
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - whole-brain modeling
+  - brain stimulation
+  - electroencephalography
+  - numerical reliability
+  - candidate selection
+  - Wilson-Cowan model

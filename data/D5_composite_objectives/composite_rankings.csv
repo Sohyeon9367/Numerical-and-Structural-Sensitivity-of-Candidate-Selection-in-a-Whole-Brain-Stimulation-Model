@@ -1,0 +1,1117 @@
+cohort,diagnosis,column,protocol,code,rank,n,score
+Development,HC,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,1,42,0.012971802037763
+Development,HC,HC proximity,INPUT_54eb3d382e15__single_60s,C15,2,42,0.0125967705203896
+Development,HC,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,3,42,0.0125832989182834
+Development,HC,HC proximity,INPUT_54eb3d382e15__single_120s,C14,4,42,0.0123605042504407
+Development,HC,HC proximity,INPUT_247fa7a41115__single_120s,C08,5,42,0.0117040860099305
+Development,HC,HC proximity,INPUT_247fa7a41115__single_60s,C09,6,42,0.0114498987883508
+Development,HC,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,7,42,0.0060960414303837
+Development,HC,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,8,42,0.0060948212545564
+Development,HC,HC proximity,INPUT_681e51a3e788__single_60s,C24,9,42,0.005904194320306
+Development,HC,HC proximity,INPUT_681e51a3e788__single_120s,C23,10,42,0.0058127512092405
+Development,HC,HC proximity,INPUT_99e0186a5200__single_120s,C32,11,42,0.0056634717145712
+Development,HC,HC proximity,INPUT_99e0186a5200__single_60s,C33,12,42,0.0055976945647869
+Development,HC,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,13,42,0.0029919886223546
+Development,HC,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,14,42,0.002947677439957
+Development,HC,HC proximity,INPUT_115630b2b183__single_60s,C06,15,42,0.0028551961351401
+Development,HC,HC proximity,INPUT_115630b2b183__single_120s,C05,16,42,0.002812648893032
+Development,HC,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,17,42,0.0027798728769229
+Development,HC,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,18,42,0.0027530362410861
+Development,HC,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,19,42,0.0005467068009225
+Development,HC,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,20,42,0.0004945919293566
+Development,HC,HC proximity,INPUT_7ac9990da817__single_60s,C30,21,42,0.0004901411930118
+Development,HC,HC proximity,INPUT_c6eacce762bc__single_60s,C39,22,42,0.0004742680805706
+Development,HC,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,23,42,0.0003520391169376
+Development,HC,HC proximity,INPUT_7ac9990da817__single_120s,C29,24,42,0.0002859897625382
+Development,HC,HC proximity,INPUT_c6eacce762bc__single_120s,C38,25,42,0.0002495503859596
+Development,HC,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,26,42,0.0002256843813667
+Development,HC,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,27,42,0.0001867219500125
+Development,HC,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,28,42,7.986905889451057e-05
+Development,HC,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,29,42,2.5006598026955373e-05
+Development,HC,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,30,42,1.59115631465645e-05
+Development,HC,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,31,42,2.3872362883703424e-06
+Development,HC,HC proximity,INPUT_b88e224f623e__single_60s,C36,32,42,-9.219401629234625e-06
+Development,HC,HC proximity,INPUT_b88e224f623e__single_120s,C35,33,42,-2.146008433795421e-05
+Development,HC,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,34,42,-0.00962522710229
+Development,HC,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,35,42,-0.0100685529182522
+Development,HC,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,36,42,-0.0142041140949132
+Development,HC,HC proximity,INPUT_06992a870751__single_120s,C02,37,42,-0.0348919208738962
+Development,HC,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,38,42,-0.0351387977579042
+Development,HC,HC proximity,INPUT_06992a870751__single_60s,C03,39,42,-0.0430285360950179
+Development,HC,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,40,42,-0.1804207573708852
+Development,HC,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.1805867866390549
+Development,HC,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,42,42,-0.1897536068072524
+Development,HC,Corrected composite,INPUT_7ac9990da817__single_120s,C29,1,42,0.7993361516254813
+Development,HC,Corrected composite,INPUT_7ac9990da817__single_60s,C30,2,42,0.7760533375963247
+Development,HC,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,3,42,0.7491426099110338
+Development,HC,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,4,42,0.7275417308619648
+Development,HC,Corrected composite,INPUT_06992a870751__single_120s,C02,5,42,0.7111273931952067
+Development,HC,Corrected composite,INPUT_06992a870751__single_60s,C03,6,42,0.6288305495648431
+Development,HC,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,7,42,0.6221701022265007
+Development,HC,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,8,42,0.6022701850378017
+Development,HC,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,9,42,0.5764753886693993
+Development,HC,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,10,42,0.4721377706864808
+Development,HC,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,11,42,0.4568517947782001
+Development,HC,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,12,42,0.3235787875218369
+Development,HC,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,13,42,0.2778457136431308
+Development,HC,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,14,42,0.2482990246184426
+Development,HC,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,15,42,0.2439732825382881
+Development,HC,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,16,42,0.2407508952935257
+Development,HC,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,17,42,0.2395703318016736
+Development,HC,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,18,42,0.2388922241243437
+Development,HC,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,19,42,0.2351581214266111
+Development,HC,Corrected composite,INPUT_247fa7a41115__single_120s,C08,20,42,0.2296807245427661
+Development,HC,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,21,42,0.2266284353353869
+Development,HC,Corrected composite,INPUT_247fa7a41115__single_60s,C09,22,42,0.2189074985450376
+Development,HC,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,23,42,0.20558915636197
+Development,HC,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,24,42,0.1237950765818866
+Development,HC,Corrected composite,INPUT_681e51a3e788__single_60s,C24,25,42,0.1217301066382615
+Development,HC,Corrected composite,INPUT_681e51a3e788__single_120s,C23,26,42,0.1215976447097782
+Development,HC,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,27,42,0.1199667587640234
+Development,HC,Corrected composite,INPUT_99e0186a5200__single_120s,C32,28,42,0.1171739610058135
+Development,HC,Corrected composite,INPUT_99e0186a5200__single_60s,C33,29,42,0.1123354371087824
+Development,HC,Corrected composite,INPUT_b88e224f623e__single_120s,C35,30,42,0.1025726866575069
+Development,HC,Corrected composite,INPUT_b88e224f623e__single_60s,C36,31,42,0.0892410445251085
+Development,HC,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,32,42,0.0622719103841676
+Development,HC,Corrected composite,INPUT_115630b2b183__single_60s,C06,33,42,0.0612870038340214
+Development,HC,Corrected composite,INPUT_115630b2b183__single_120s,C05,34,42,0.0612715584102102
+Development,HC,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,35,42,0.0604971581293408
+Development,HC,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,36,42,0.0590792255144482
+Development,HC,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,37,42,0.0567475616838475
+Development,HC,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,38,42,0.0082136311540649
+Development,HC,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,39,42,0.0081153013311938
+Development,HC,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,40,42,-0.0921834516775981
+Development,HC,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.0957503730326174
+Development,HC,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,42,42,-0.1187874734322372
+Development,HC,No online gamma,INPUT_06992a870751__single_120s,C02,1,42,0.4231910277393462
+Development,HC,No online gamma,INPUT_06992a870751__single_60s,C03,2,42,0.3744166879333893
+Development,HC,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,3,42,0.3427129129944691
+Development,HC,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,4,42,0.2441670690395234
+Development,HC,No online gamma,INPUT_54eb3d382e15__single_60s,C15,5,42,0.2397604187696571
+Development,HC,No online gamma,INPUT_54eb3d382e15__single_120s,C14,6,42,0.2390750251718014
+Development,HC,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,7,42,0.2353470672927116
+Development,HC,No online gamma,INPUT_247fa7a41115__single_120s,C08,8,42,0.2298674659865816
+Development,HC,No online gamma,INPUT_247fa7a41115__single_60s,C09,9,42,0.2190820640793369
+Development,HC,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,10,42,0.185282905511684
+Development,HC,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,11,42,0.1650329033199833
+Development,HC,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,12,42,0.1238891536339937
+Development,HC,No online gamma,INPUT_681e51a3e788__single_60s,C24,13,42,0.1218227065300275
+Development,HC,No online gamma,INPUT_681e51a3e788__single_120s,C23,14,42,0.1216866811427756
+Development,HC,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,15,42,0.1200594540607181
+Development,HC,No online gamma,INPUT_99e0186a5200__single_120s,C32,16,42,0.1172653906261849
+Development,HC,No online gamma,INPUT_99e0186a5200__single_60s,C33,17,42,0.1124204557262428
+Development,HC,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,18,42,0.0920685016491048
+Development,HC,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,19,42,0.0623182893348533
+Development,HC,No online gamma,INPUT_115630b2b183__single_60s,C06,20,42,0.0613327026799339
+Development,HC,No online gamma,INPUT_115630b2b183__single_120s,C05,21,42,0.0613155289383603
+Development,HC,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,22,42,0.0605431255357684
+Development,HC,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,23,42,0.0591245477181436
+Development,HC,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,24,42,0.0567896673814476
+Development,HC,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,25,42,0.0126998545710502
+Development,HC,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,26,42,0.0120991147397409
+Development,HC,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,27,42,0.0035610428824023
+Development,HC,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,28,42,0.0034809239269467
+Development,HC,No online gamma,INPUT_b88e224f623e__single_60s,C36,29,42,0.0010678698837359
+Development,HC,No online gamma,INPUT_b88e224f623e__single_120s,C35,30,42,0.0010500788469245
+Development,HC,No online gamma,INPUT_c6eacce762bc__single_120s,C38,31,42,-0.0013369205180529
+Development,HC,No online gamma,INPUT_7ac9990da817__single_120s,C29,32,42,-0.0037266677789559
+Development,HC,No online gamma,INPUT_c6eacce762bc__single_60s,C39,33,42,-0.0051050142224304
+Development,HC,No online gamma,INPUT_7ac9990da817__single_60s,C30,34,42,-0.0087285910760655
+Development,HC,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,35,42,-0.1498048199266169
+Development,HC,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,36,42,-0.1558637826641403
+Development,HC,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,37,42,-0.179318390643498
+Development,HC,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,38,42,-0.1885204018560636
+Development,HC,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,39,42,-0.2095506125963515
+Development,HC,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.4989682118752679
+Development,HC,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.5734835941200376
+Development,HC,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,42,42,-0.5879123722751705
+Development,HC,No all gamma,INPUT_06992a870751__single_120s,C02,1,42,0.4231912411671663
+Development,HC,No all gamma,INPUT_06992a870751__single_60s,C03,2,42,0.3744168224913946
+Development,HC,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,3,42,0.369606502492052
+Development,HC,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,4,42,0.2442622468421319
+Development,HC,No all gamma,INPUT_54eb3d382e15__single_60s,C15,5,42,0.2397614428132198
+Development,HC,No all gamma,INPUT_54eb3d382e15__single_120s,C14,6,42,0.2390760272239082
+Development,HC,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,7,42,0.2354755966162409
+Development,HC,No all gamma,INPUT_247fa7a41115__single_120s,C08,8,42,0.2298689684647315
+Development,HC,No all gamma,INPUT_247fa7a41115__single_60s,C09,9,42,0.2190822613431295
+Development,HC,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,10,42,0.1852829993133953
+Development,HC,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,11,42,0.16503296788421
+Development,HC,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,12,42,0.1570881318286119
+Development,HC,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,13,42,0.1239273673361311
+Development,HC,No all gamma,INPUT_681e51a3e788__single_60s,C24,14,42,0.1218232237577449
+Development,HC,No all gamma,INPUT_681e51a3e788__single_120s,C23,15,42,0.1216871842630145
+Development,HC,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,16,42,0.1201278026569719
+Development,HC,No all gamma,INPUT_99e0186a5200__single_120s,C32,17,42,0.1172661476705977
+Development,HC,No all gamma,INPUT_99e0186a5200__single_60s,C33,18,42,0.1124205554442648
+Development,HC,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,19,42,0.0623356699734782
+Development,HC,No all gamma,INPUT_115630b2b183__single_60s,C06,20,42,0.0613329627485545
+Development,HC,No all gamma,INPUT_115630b2b183__single_120s,C05,21,42,0.0613157810673078
+Development,HC,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,22,42,0.060577496251973
+Development,HC,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,23,42,0.0591249277137673
+Development,HC,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,24,42,0.0567897175140762
+Development,HC,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,25,42,0.0126998545710502
+Development,HC,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,26,42,0.0120991147397409
+Development,HC,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,27,42,0.0105907557540403
+Development,HC,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,28,42,0.0035610428824023
+Development,HC,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,29,42,0.0034809239269467
+Development,HC,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,30,42,0.0028786503058984
+Development,HC,No all gamma,INPUT_b88e224f623e__single_60s,C36,31,42,0.0010678698837359
+Development,HC,No all gamma,INPUT_b88e224f623e__single_120s,C35,32,42,0.0010500788469245
+Development,HC,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,33,42,0.0008026185631904
+Development,HC,No all gamma,INPUT_c6eacce762bc__single_120s,C38,34,42,-0.0013369205180529
+Development,HC,No all gamma,INPUT_7ac9990da817__single_120s,C29,35,42,-0.0037266677789559
+Development,HC,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,36,42,-0.0043744540368492
+Development,HC,No all gamma,INPUT_c6eacce762bc__single_60s,C39,37,42,-0.0051050142224304
+Development,HC,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,38,42,-0.0074451077542872
+Development,HC,No all gamma,INPUT_7ac9990da817__single_60s,C30,39,42,-0.0087285910760655
+Development,HC,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.4989676925093189
+Development,HC,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.5879121016603167
+Development,HC,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,42,42,-0.6055096671485987
+Development,HC,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.3347443566698491
+Development,HC,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,2,9,0.3163569684157934
+Development,HC,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,3,9,0.3148865802736185
+Development,HC,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,4,9,0.158946471905659
+Development,HC,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,5,9,0.1507666096680674
+Development,HC,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,6,9,0.1449460494730441
+Development,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,7,9,0.0603398453377506
+Development,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,8,9,0.0593269246418458
+Development,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,9,9,0.0526716586933988
+Development,HC,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.2200574627353774
+Development,HC,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,2,9,0.1994517509966121
+Development,HC,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,3,9,0.1773973550248676
+Development,HC,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.0914794138744714
+Development,HC,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,5,9,0.0673560167374341
+Development,HC,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,6,9,0.0508546963639122
+Development,HC,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,7,9,0.030013835870961
+Development,HC,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,8,9,0.0112016137642779
+Development,HC,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,9,9,-0.0026282789844027
+Development,MCI,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,1,42,0.0037307815538642
+Development,MCI,HC proximity,INPUT_7ac9990da817__single_120s,C29,2,42,0.0012998452043125
+Development,MCI,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,3,42,0.0012312510507474
+Development,MCI,HC proximity,INPUT_c6eacce762bc__single_120s,C38,4,42,0.0006196659079681
+Development,MCI,HC proximity,INPUT_b88e224f623e__single_120s,C35,5,42,-0.0007913082480873
+Development,MCI,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,6,42,-0.0012088668135422
+Development,MCI,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,7,42,-0.0013698859716657
+Development,MCI,HC proximity,INPUT_7ac9990da817__single_60s,C30,8,42,-0.001571225319466
+Development,MCI,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,9,42,-0.0016393798599955
+Development,MCI,HC proximity,INPUT_115630b2b183__single_120s,C05,10,42,-0.0017641183078825
+Development,MCI,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,11,42,-0.0019798658023491
+Development,MCI,HC proximity,INPUT_b88e224f623e__single_60s,C36,12,42,-0.0020834917894687
+Development,MCI,HC proximity,INPUT_c6eacce762bc__single_60s,C39,13,42,-0.0021325626774396
+Development,MCI,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,14,42,-0.0023108551614385
+Development,MCI,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,15,42,-0.0023529967506712
+Development,MCI,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,16,42,-0.0024461126589564
+Development,MCI,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,17,42,-0.0024517073063339
+Development,MCI,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,18,42,-0.0024856104028543
+Development,MCI,HC proximity,INPUT_681e51a3e788__single_120s,C23,19,42,-0.0025022403735584
+Development,MCI,HC proximity,INPUT_681e51a3e788__single_60s,C24,20,42,-0.0032196401642833
+Development,MCI,HC proximity,INPUT_115630b2b183__single_60s,C06,21,42,-0.0036491113763095
+Development,MCI,HC proximity,INPUT_54eb3d382e15__single_60s,C15,22,42,-0.0046451673069096
+Development,MCI,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,23,42,-0.0046955427943363
+Development,MCI,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,24,42,-0.0050013819180855
+Development,MCI,HC proximity,INPUT_99e0186a5200__single_60s,C33,25,42,-0.0088911654637026
+Development,MCI,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,26,42,-0.0107976716190611
+Development,MCI,HC proximity,INPUT_99e0186a5200__single_120s,C32,27,42,-0.0114270160892706
+Development,MCI,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,28,42,-0.0114635375828603
+Development,MCI,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,29,42,-0.0119012629638086
+Development,MCI,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,30,42,-0.0121141761194965
+Development,MCI,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,31,42,-0.0125969132202231
+Development,MCI,HC proximity,INPUT_54eb3d382e15__single_120s,C14,32,42,-0.0148815767832845
+Development,MCI,HC proximity,INPUT_06992a870751__single_120s,C02,33,42,-0.0181285873013856
+Development,MCI,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,34,42,-0.0256210988589238
+Development,MCI,HC proximity,INPUT_06992a870751__single_60s,C03,35,42,-0.0266851175461825
+Development,MCI,HC proximity,INPUT_247fa7a41115__single_60s,C09,36,42,-0.0274371044492361
+Development,MCI,HC proximity,INPUT_247fa7a41115__single_120s,C08,37,42,-0.0292402076434845
+Development,MCI,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,38,42,-0.0298191333299187
+Development,MCI,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,39,42,-0.0356481408693468
+Development,MCI,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.0530686850252985
+Development,MCI,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.0670846194433936
+Development,MCI,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,42,42,-0.0759602762849805
+Development,MCI,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,1,42,1.2451586032880555
+Development,MCI,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,2,42,1.1683504120234878
+Development,MCI,Corrected composite,INPUT_7ac9990da817__single_120s,C29,3,42,1.1222741943043326
+Development,MCI,Corrected composite,INPUT_7ac9990da817__single_60s,C30,4,42,1.0578057833533925
+Development,MCI,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,5,42,1.01763946281775
+Development,MCI,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,6,42,0.957327124614428
+Development,MCI,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,7,42,0.5273057812016918
+Development,MCI,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,8,42,0.4952960609615579
+Development,MCI,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,9,42,0.432467121663995
+Development,MCI,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,10,42,0.2516646791377191
+Development,MCI,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,11,42,0.2157216742291004
+Development,MCI,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,12,42,0.1640946667725309
+Development,MCI,Corrected composite,INPUT_06992a870751__single_120s,C02,13,42,0.1231954399216227
+Development,MCI,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,14,42,0.1154178135952874
+Development,MCI,Corrected composite,INPUT_b88e224f623e__single_120s,C35,15,42,0.1091877728123742
+Development,MCI,Corrected composite,INPUT_b88e224f623e__single_60s,C36,16,42,0.0822911577900607
+Development,MCI,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,17,42,0.0816442285645651
+Development,MCI,Corrected composite,INPUT_06992a870751__single_60s,C03,18,42,0.0437147925279558
+Development,MCI,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,19,42,0.0259567669661899
+Development,MCI,Corrected composite,INPUT_115630b2b183__single_120s,C05,20,42,-0.0071822065177314
+Development,MCI,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,21,42,-0.0124438444583785
+Development,MCI,Corrected composite,INPUT_115630b2b183__single_60s,C06,22,42,-0.0124893367543338
+Development,MCI,Corrected composite,INPUT_681e51a3e788__single_120s,C23,23,42,-0.0130694958939977
+Development,MCI,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,24,42,-0.0136287572016925
+Development,MCI,Corrected composite,INPUT_681e51a3e788__single_60s,C24,25,42,-0.0144397316404078
+Development,MCI,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,26,42,-0.0183620585222985
+Development,MCI,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,27,42,-0.0194497870377736
+Development,MCI,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,28,42,-0.0216311326483507
+Development,MCI,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,29,42,-0.0216346090687325
+Development,MCI,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,30,42,-0.0296224894501333
+Development,MCI,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,31,42,-0.0301452263930364
+Development,MCI,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,32,42,-0.0370554443113949
+Development,MCI,Corrected composite,INPUT_99e0186a5200__single_60s,C33,33,42,-0.0455762701158985
+Development,MCI,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,34,42,-0.0506244819145159
+Development,MCI,Corrected composite,INPUT_99e0186a5200__single_120s,C32,35,42,-0.0532353699029348
+Development,MCI,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,36,42,-0.0611004879543823
+Development,MCI,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,37,42,-0.0796415619385835
+Development,MCI,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,38,42,-0.1425857834959129
+Development,MCI,Corrected composite,INPUT_247fa7a41115__single_120s,C08,39,42,-0.1572858994376975
+Development,MCI,Corrected composite,INPUT_247fa7a41115__single_60s,C09,40,42,-0.1603449728888359
+Development,MCI,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.1731971642170515
+Development,MCI,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,42,42,-0.183654439125806
+Development,MCI,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,1,42,0.1946964927653705
+Development,MCI,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,2,42,0.1715722935167709
+Development,MCI,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,3,42,0.0262814922563231
+Development,MCI,No online gamma,INPUT_7ac9990da817__single_120s,C29,4,42,0.0117217069852326
+Development,MCI,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,5,42,0.0100850676183242
+Development,MCI,No online gamma,INPUT_c6eacce762bc__single_120s,C38,6,42,0.0090623205674231
+Development,MCI,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,7,42,0.0033267998435538
+Development,MCI,No online gamma,INPUT_7ac9990da817__single_60s,C30,8,42,0.003186540340682
+Development,MCI,No online gamma,INPUT_c6eacce762bc__single_60s,C39,9,42,0.0027254158557742
+Development,MCI,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,10,42,0.0020730531260813
+Development,MCI,No online gamma,INPUT_b88e224f623e__single_120s,C35,11,42,0.0003486658336034
+Development,MCI,No online gamma,INPUT_b88e224f623e__single_60s,C36,12,42,-0.0024991840488075
+Development,MCI,No online gamma,INPUT_115630b2b183__single_120s,C05,13,42,-0.0069817433205752
+Development,MCI,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,14,42,-0.0122267046205297
+Development,MCI,No online gamma,INPUT_115630b2b183__single_60s,C06,15,42,-0.012271915410001
+Development,MCI,No online gamma,INPUT_681e51a3e788__single_120s,C23,16,42,-0.0126744464832438
+Development,MCI,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,17,42,-0.0133946025071009
+Development,MCI,No online gamma,INPUT_681e51a3e788__single_60s,C24,18,42,-0.0140478404257349
+Development,MCI,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,19,42,-0.0181243421980743
+Development,MCI,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,20,42,-0.0213987784101837
+Development,MCI,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,21,42,-0.032155104798135
+Development,MCI,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,22,42,-0.0361005070669655
+Development,MCI,No online gamma,INPUT_54eb3d382e15__single_60s,C15,23,42,-0.036267890452945
+Development,MCI,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,24,42,-0.0362707083937783
+Development,MCI,No online gamma,INPUT_99e0186a5200__single_60s,C33,25,42,-0.0450283211516765
+Development,MCI,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,26,42,-0.0501178280593607
+Development,MCI,No online gamma,INPUT_99e0186a5200__single_120s,C32,27,42,-0.0527210229026736
+Development,MCI,No online gamma,INPUT_06992a870751__single_120s,C02,28,42,-0.0604844881180856
+Development,MCI,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,29,42,-0.0605866935188545
+Development,MCI,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,30,42,-0.0663663067875514
+Development,MCI,No online gamma,INPUT_54eb3d382e15__single_120s,C14,31,42,-0.0787474269893825
+Development,MCI,No online gamma,INPUT_06992a870751__single_60s,C03,32,42,-0.0913009128910403
+Development,MCI,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,33,42,-0.0923657811194063
+Development,MCI,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,34,42,-0.108319943911802
+Development,MCI,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,35,42,-0.1414960216687112
+Development,MCI,No online gamma,INPUT_247fa7a41115__single_120s,C08,36,42,-0.1561549451622483
+Development,MCI,No online gamma,INPUT_247fa7a41115__single_60s,C09,37,42,-0.1591256165081296
+Development,MCI,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,38,42,-0.1825278122379672
+Development,MCI,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,39,42,-0.1933533500781102
+Development,MCI,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.2767582666218718
+Development,MCI,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.3150726484980499
+Development,MCI,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,42,42,-0.5864229478448261
+Development,MCI,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,1,42,0.0262814922563231
+Development,MCI,No all gamma,INPUT_7ac9990da817__single_120s,C29,2,42,0.0117217069852326
+Development,MCI,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,3,42,0.0100850676183242
+Development,MCI,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,4,42,0.0100792808906429
+Development,MCI,No all gamma,INPUT_c6eacce762bc__single_120s,C38,5,42,0.0090623205674231
+Development,MCI,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,6,42,0.0033268056162227
+Development,MCI,No all gamma,INPUT_7ac9990da817__single_60s,C30,7,42,0.003186540340682
+Development,MCI,No all gamma,INPUT_c6eacce762bc__single_60s,C39,8,42,0.0027254158557742
+Development,MCI,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,9,42,0.0020730814169796
+Development,MCI,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,10,42,0.000970503866461
+Development,MCI,No all gamma,INPUT_b88e224f623e__single_120s,C35,11,42,0.0003486658336034
+Development,MCI,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,12,42,-0.0018791227445002
+Development,MCI,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,13,42,-0.0019025783758315
+Development,MCI,No all gamma,INPUT_b88e224f623e__single_60s,C36,14,42,-0.0024991616636351
+Development,MCI,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,15,42,-0.0057707221320562
+Development,MCI,No all gamma,INPUT_115630b2b183__single_120s,C05,16,42,-0.0069811252065205
+Development,MCI,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,17,42,-0.0122259805257639
+Development,MCI,No all gamma,INPUT_115630b2b183__single_60s,C06,18,42,-0.0122717321811418
+Development,MCI,No all gamma,INPUT_681e51a3e788__single_120s,C23,19,42,-0.0126731842877961
+Development,MCI,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,20,42,-0.0133945582123867
+Development,MCI,No all gamma,INPUT_681e51a3e788__single_60s,C24,21,42,-0.0140474788473555
+Development,MCI,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,22,42,-0.0178303775050281
+Development,MCI,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,23,42,-0.0208535102352024
+Development,MCI,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,24,42,-0.0321539787098419
+Development,MCI,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,25,42,-0.0360998919294627
+Development,MCI,No all gamma,INPUT_54eb3d382e15__single_60s,C15,26,42,-0.0362671829789434
+Development,MCI,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,27,42,-0.0399343069227207
+Development,MCI,No all gamma,INPUT_99e0186a5200__single_60s,C33,28,42,-0.0450282370406138
+Development,MCI,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,29,42,-0.0499403617616313
+Development,MCI,No all gamma,INPUT_99e0186a5200__single_120s,C32,30,42,-0.0527195407373427
+Development,MCI,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,31,42,-0.0585029414670924
+Development,MCI,No all gamma,INPUT_06992a870751__single_120s,C02,32,42,-0.0604825747765271
+Development,MCI,No all gamma,INPUT_54eb3d382e15__single_120s,C14,33,42,-0.0787446764230338
+Development,MCI,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,34,42,-0.0904377856023162
+Development,MCI,No all gamma,INPUT_06992a870751__single_60s,C03,35,42,-0.0912963598810138
+Development,MCI,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,36,42,-0.1409646353732462
+Development,MCI,No all gamma,INPUT_247fa7a41115__single_120s,C08,37,42,-0.1561517631665576
+Development,MCI,No all gamma,INPUT_247fa7a41115__single_60s,C09,38,42,-0.1591253940712952
+Development,MCI,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,39,42,-0.1776191326029866
+Development,MCI,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.2767531345376234
+Development,MCI,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.3150702003447497
+Development,MCI,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,42,42,-0.3838904797267659
+Development,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.1162538274066324
+Development,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,2,9,0.1123494017865696
+Development,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,3,9,0.0994678480464539
+Development,MCI,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,4,9,0.0417048950932657
+Development,MCI,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,5,9,0.0366303473549001
+Development,MCI,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,6,9,0.0211813229556378
+Development,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,7,9,0.007035422621641
+Development,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,8,9,0.0040607833684713
+Development,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,9,9,-0.0101025686680907
+Development,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.1282444334482272
+Development,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,2,9,0.1208355351661658
+Development,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,3,9,0.1064417640903059
+Development,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.059726774557243
+Development,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,5,9,0.0540346495115767
+Development,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,6,9,0.039129910039238
+Development,MCI,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,7,9,0.0265236406254241
+Development,MCI,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,8,9,0.0217866713802646
+Development,MCI,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,9,9,0.0104166603787546
+Development,AD,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,1,42,0.0002206721903998
+Development,AD,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,2,42,0.0001987018945176
+Development,AD,HC proximity,INPUT_b88e224f623e__single_120s,C35,3,42,-3.531533623743477e-05
+Development,AD,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,4,42,-5.2553595966120525e-05
+Development,AD,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,5,42,-0.0002164448200382
+Development,AD,HC proximity,INPUT_b88e224f623e__single_60s,C36,6,42,-0.0006610543386226
+Development,AD,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,7,42,-0.0009865338567207
+Development,AD,HC proximity,INPUT_c6eacce762bc__single_120s,C38,8,42,-0.0012050631839143
+Development,AD,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,9,42,-0.0012447657468507
+Development,AD,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,10,42,-0.0017043125480965
+Development,AD,HC proximity,INPUT_7ac9990da817__single_120s,C29,11,42,-0.0018213979043738
+Development,AD,HC proximity,INPUT_c6eacce762bc__single_60s,C39,12,42,-0.0018523757996596
+Development,AD,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,13,42,-0.0019767877840952
+Development,AD,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,14,42,-0.0024424601073566
+Development,AD,HC proximity,INPUT_7ac9990da817__single_60s,C30,15,42,-0.0031020986999809
+Development,AD,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,16,42,-0.0039521804891146
+Development,AD,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,17,42,-0.0039859374618828
+Development,AD,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,18,42,-0.004059064687933
+Development,AD,HC proximity,INPUT_115630b2b183__single_60s,C06,19,42,-0.0043484692721313
+Development,AD,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,20,42,-0.0045850400883979
+Development,AD,HC proximity,INPUT_115630b2b183__single_120s,C05,21,42,-0.0050204181827236
+Development,AD,HC proximity,INPUT_99e0186a5200__single_120s,C32,22,42,-0.0079109094660081
+Development,AD,HC proximity,INPUT_99e0186a5200__single_60s,C33,23,42,-0.0080529051217229
+Development,AD,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,24,42,-0.0080607148199132
+Development,AD,HC proximity,INPUT_681e51a3e788__single_60s,C24,25,42,-0.00810727586496
+Development,AD,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,26,42,-0.009018935232061
+Development,AD,HC proximity,INPUT_681e51a3e788__single_120s,C23,27,42,-0.0102569068459826
+Development,AD,HC proximity,INPUT_54eb3d382e15__single_60s,C15,28,42,-0.015428574212172
+Development,AD,HC proximity,INPUT_247fa7a41115__single_120s,C08,29,42,-0.0161045038129222
+Development,AD,HC proximity,INPUT_247fa7a41115__single_60s,C09,30,42,-0.0161665691871957
+Development,AD,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,31,42,-0.0173431709823722
+Development,AD,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,32,42,-0.0175006540052554
+Development,AD,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,33,42,-0.0201001239474113
+Development,AD,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,34,42,-0.0218606093629947
+Development,AD,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,35,42,-0.0222987381180027
+Development,AD,HC proximity,INPUT_54eb3d382e15__single_120s,C14,36,42,-0.0277602714250951
+Development,AD,HC proximity,INPUT_06992a870751__single_60s,C03,37,42,-0.0585517703339334
+Development,AD,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,38,42,-0.061555046596221
+Development,AD,HC proximity,INPUT_06992a870751__single_120s,C02,39,42,-0.0655672259290319
+Development,AD,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,40,42,-0.1144682860913142
+Development,AD,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.1177672340835847
+Development,AD,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,42,42,-0.1326369155228741
+Development,AD,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,1,42,0.7413886754725831
+Development,AD,Corrected composite,INPUT_7ac9990da817__single_120s,C29,2,42,0.713604559034536
+Development,AD,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,3,42,0.682992866524974
+Development,AD,Corrected composite,INPUT_7ac9990da817__single_60s,C30,4,42,0.6796794923664727
+Development,AD,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,5,42,0.6647101160833729
+Development,AD,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,6,42,0.633820692320076
+Development,AD,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,7,42,0.3713837986306187
+Development,AD,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,8,42,0.3704821585626527
+Development,AD,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,9,42,0.3416648298288113
+Development,AD,Corrected composite,INPUT_06992a870751__single_60s,C03,10,42,0.2922673572364476
+Development,AD,Corrected composite,INPUT_06992a870751__single_120s,C02,11,42,0.2882050474473668
+Development,AD,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,12,42,0.2333155217181658
+Development,AD,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,13,42,0.1875920900308866
+Development,AD,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,14,42,0.184337084258691
+Development,AD,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,15,42,0.181384564245728
+Development,AD,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,16,42,0.1793014812393271
+Development,AD,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,17,42,0.1649822502062853
+Development,AD,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,18,42,0.1392392966603181
+Development,AD,Corrected composite,INPUT_247fa7a41115__single_60s,C09,19,42,0.138051123876031
+Development,AD,Corrected composite,INPUT_247fa7a41115__single_120s,C08,20,42,0.1358960626653307
+Development,AD,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,21,42,0.1253590341747448
+Development,AD,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,22,42,0.0993781551102482
+Development,AD,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,23,42,0.0897496459557815
+Development,AD,Corrected composite,INPUT_b88e224f623e__single_120s,C35,24,42,0.0815404012681693
+Development,AD,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,25,42,0.0733079808196489
+Development,AD,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,26,42,0.0700953337621341
+Development,AD,Corrected composite,INPUT_99e0186a5200__single_120s,C32,27,42,0.0695595704430048
+Development,AD,Corrected composite,INPUT_99e0186a5200__single_60s,C33,28,42,0.0693784563685002
+Development,AD,Corrected composite,INPUT_b88e224f623e__single_60s,C36,29,42,0.068571034090205
+Development,AD,Corrected composite,INPUT_681e51a3e788__single_60s,C24,30,42,0.0661255492166345
+Development,AD,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,31,42,0.0624726311973903
+Development,AD,Corrected composite,INPUT_681e51a3e788__single_120s,C23,32,42,0.0458601961025943
+Development,AD,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,33,42,0.0354414218912492
+Development,AD,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,34,42,0.0348102694967743
+Development,AD,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,35,42,0.0343317926413703
+Development,AD,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,36,42,0.0317940713169564
+Development,AD,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,37,42,0.0303525848413657
+Development,AD,Corrected composite,INPUT_115630b2b183__single_60s,C06,38,42,0.0302565332159495
+Development,AD,Corrected composite,INPUT_115630b2b183__single_120s,C05,39,42,0.0234056016178118
+Development,AD,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,40,42,-0.2411500354445443
+Development,AD,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.2616312967727739
+Development,AD,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,42,42,-0.3300455931110329
+Development,AD,No online gamma,INPUT_54eb3d382e15__single_60s,C15,1,42,0.1395770893403352
+Development,AD,No online gamma,INPUT_247fa7a41115__single_60s,C09,2,42,0.1383583215354517
+Development,AD,No online gamma,INPUT_247fa7a41115__single_120s,C08,3,42,0.1361970200809137
+Development,AD,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,4,42,0.1256794021803651
+Development,AD,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,5,42,0.0901153350429262
+Development,AD,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,6,42,0.0875544053836416
+Development,AD,No online gamma,INPUT_06992a870751__single_60s,C03,7,42,0.0772319346692775
+Development,AD,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,8,42,0.0705672850121809
+Development,AD,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,9,42,0.0702449720840375
+Development,AD,No online gamma,INPUT_99e0186a5200__single_120s,C32,10,42,0.0697052728542862
+Development,AD,No online gamma,INPUT_99e0186a5200__single_60s,C33,11,42,0.0695285996280169
+Development,AD,No online gamma,INPUT_681e51a3e788__single_60s,C24,12,42,0.0662910725544646
+Development,AD,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,13,42,0.0626322735138821
+Development,AD,No online gamma,INPUT_06992a870751__single_120s,C02,14,42,0.053889723962983
+Development,AD,No online gamma,INPUT_681e51a3e788__single_120s,C23,15,42,0.0460278259690405
+Development,AD,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,16,42,0.0355153443492536
+Development,AD,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,17,42,0.0352501006338155
+Development,AD,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,18,42,0.0348830114148816
+Development,AD,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,19,42,0.0344068631705107
+Development,AD,No online gamma,INPUT_54eb3d382e15__single_120s,C14,20,42,0.0321984280351828
+Development,AD,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,21,42,0.0304324399471895
+Development,AD,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,22,42,0.0303759524893155
+Development,AD,No online gamma,INPUT_115630b2b183__single_60s,C06,23,42,0.0303416219182107
+Development,AD,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,24,42,0.0248987458764345
+Development,AD,No online gamma,INPUT_115630b2b183__single_120s,C05,25,42,0.0234908054696144
+Development,AD,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,26,42,0.0171779708850854
+Development,AD,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,27,42,0.0129169758215836
+Development,AD,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,28,42,0.0120321210605412
+Development,AD,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,29,42,0.0016715540396136
+Development,AD,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,30,42,0.0003090331080909
+Development,AD,No online gamma,INPUT_b88e224f623e__single_120s,C35,31,42,0.0001035419590194
+Development,AD,No online gamma,INPUT_c6eacce762bc__single_120s,C38,32,42,-0.0051471745385346
+Development,AD,No online gamma,INPUT_c6eacce762bc__single_60s,C39,33,42,-0.006615277554868
+Development,AD,No online gamma,INPUT_b88e224f623e__single_60s,C36,34,42,-0.0069884007215429
+Development,AD,No online gamma,INPUT_7ac9990da817__single_120s,C29,35,42,-0.0087025777718671
+Development,AD,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,36,42,-0.0119449364915409
+Development,AD,No online gamma,INPUT_7ac9990da817__single_60s,C30,37,42,-0.0133314619294389
+Development,AD,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,38,42,-0.0182917931003799
+Development,AD,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,39,42,-0.0199920742245771
+Development,AD,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,40,42,-0.6480868061156551
+Development,AD,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,41,42,-0.6640741414150578
+Development,AD,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,42,42,-0.752369030598809
+Development,AD,No all gamma,INPUT_54eb3d382e15__single_60s,C15,1,42,0.1395808829241133
+Development,AD,No all gamma,INPUT_247fa7a41115__single_60s,C09,2,42,0.1383595556848349
+Development,AD,No all gamma,INPUT_247fa7a41115__single_120s,C08,3,42,0.1361975602815273
+Development,AD,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,4,42,0.1259336685240976
+Development,AD,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,5,42,0.0903056417548092
+Development,AD,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,6,42,0.0875544053836416
+Development,AD,No all gamma,INPUT_06992a870751__single_60s,C03,7,42,0.0772319346692775
+Development,AD,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,8,42,0.0705673345438031
+Development,AD,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,9,42,0.0702579527310757
+Development,AD,No all gamma,INPUT_99e0186a5200__single_120s,C32,10,42,0.0697055390580514
+Development,AD,No all gamma,INPUT_99e0186a5200__single_60s,C33,11,42,0.0695292182144637
+Development,AD,No all gamma,INPUT_681e51a3e788__single_60s,C24,12,42,0.0662929677607202
+Development,AD,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,13,42,0.0626065263639224
+Development,AD,No all gamma,INPUT_06992a870751__single_120s,C02,14,42,0.0538898237956628
+Development,AD,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,15,42,0.0521359669714494
+Development,AD,No all gamma,INPUT_681e51a3e788__single_120s,C23,16,42,0.0460284662644193
+Development,AD,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,17,42,0.0457494248458122
+Development,AD,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,18,42,0.035516339187669
+Development,AD,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,19,42,0.0348831433462623
+Development,AD,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,20,42,0.0344071729484778
+Development,AD,No all gamma,INPUT_54eb3d382e15__single_120s,C14,21,42,0.0321997116345289
+Development,AD,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,22,42,0.030400385979296
+Development,AD,No all gamma,INPUT_115630b2b183__single_60s,C06,23,42,0.0303425698167658
+Development,AD,No all gamma,INPUT_115630b2b183__single_120s,C05,24,42,0.0234911247982618
+Development,AD,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,25,42,0.0026265381915223
+Development,AD,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,26,42,0.0016715540396136
+Development,AD,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,27,42,0.0010350828972723
+Development,AD,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,28,42,0.0006577554507663
+Development,AD,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,29,42,0.0003090331080909
+Development,AD,No all gamma,INPUT_b88e224f623e__single_120s,C35,30,42,0.0001035419590194
+Development,AD,No all gamma,INPUT_c6eacce762bc__single_120s,C38,31,42,-0.0051471745385346
+Development,AD,No all gamma,INPUT_c6eacce762bc__single_60s,C39,32,42,-0.006615277554868
+Development,AD,No all gamma,INPUT_b88e224f623e__single_60s,C36,33,42,-0.0069884007215429
+Development,AD,No all gamma,INPUT_7ac9990da817__single_120s,C29,34,42,-0.0087025777718671
+Development,AD,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,35,42,-0.0088861016713921
+Development,AD,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,36,42,-0.0101742997505769
+Development,AD,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,37,42,-0.0119449364915409
+Development,AD,No all gamma,INPUT_7ac9990da817__single_60s,C30,38,42,-0.0133314619294389
+Development,AD,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,39,42,-0.0182917931003799
+Development,AD,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,40,42,-0.6640733610214027
+Development,AD,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-0.6918749764922514
+Development,AD,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,42,42,-0.7523688634476619
+Development,AD,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.2561672109334111
+Development,AD,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,2,9,0.2556447506730926
+Development,AD,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,3,9,0.2475846119687186
+Development,AD,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,4,9,0.1340072715501988
+Development,AD,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,5,9,0.1251037151927657
+Development,AD,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,6,9,0.116877540407641
+Development,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,7,9,0.0589931131582838
+Development,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,8,9,0.0502871111351114
+Development,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,9,9,0.0437388046732115
+Development,AD,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.2026588248471272
+Development,AD,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,2,9,0.1905499481315886
+Development,AD,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,3,9,0.1869138689552363
+Development,AD,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.0990983382636009
+Development,AD,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,5,9,0.0877735411718199
+Development,AD,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,6,9,0.0852820993068546
+Development,AD,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,7,9,0.0461159082932981
+Development,AD,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,8,9,0.0366029893372603
+Development,AD,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,9,9,0.0346009994299156
+Confirmation,HC,HC proximity,INPUT_54eb3d382e15__single_120s,C14,1,42,0.00859122220728
+Confirmation,HC,HC proximity,INPUT_54eb3d382e15__single_60s,C15,2,42,0.0084893157654895
+Confirmation,HC,HC proximity,INPUT_247fa7a41115__single_120s,C08,3,42,0.0048888324670464
+Confirmation,HC,HC proximity,INPUT_247fa7a41115__single_60s,C09,4,42,0.0043691077948866
+Confirmation,HC,HC proximity,INPUT_681e51a3e788__single_120s,C23,5,42,0.0040717693798688
+Confirmation,HC,HC proximity,INPUT_681e51a3e788__single_60s,C24,6,42,0.0039432641004686
+Confirmation,HC,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,7,42,0.0037361932656788
+Confirmation,HC,HC proximity,INPUT_99e0186a5200__single_120s,C32,8,42,0.0033429826284913
+Confirmation,HC,HC proximity,INPUT_99e0186a5200__single_60s,C33,9,42,0.0031202505829327
+Confirmation,HC,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,10,42,0.0026406387596746
+Confirmation,HC,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,11,42,0.0022517174165506
+Confirmation,HC,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,12,42,0.0022127860227862
+Confirmation,HC,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,13,42,0.0019674719197569
+Confirmation,HC,HC proximity,INPUT_115630b2b183__single_120s,C05,14,42,0.0019251640666031
+Confirmation,HC,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,15,42,0.0019222628395737
+Confirmation,HC,HC proximity,INPUT_115630b2b183__single_60s,C06,16,42,0.0018550571113791
+Confirmation,HC,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,17,42,0.0015903961954263
+Confirmation,HC,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,18,42,0.001277880505723
+Confirmation,HC,HC proximity,INPUT_7ac9990da817__single_120s,C29,19,42,0.0004401816609164
+Confirmation,HC,HC proximity,INPUT_c6eacce762bc__single_120s,C38,20,42,0.0004091316167678
+Confirmation,HC,HC proximity,INPUT_b88e224f623e__single_120s,C35,21,42,0.0003668305860097
+Confirmation,HC,HC proximity,INPUT_b88e224f623e__single_60s,C36,22,42,0.0003336489556347
+Confirmation,HC,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,23,42,0.0003149423854623
+Confirmation,HC,HC proximity,INPUT_7ac9990da817__single_60s,C30,24,42,6.179367484637766e-05
+Confirmation,HC,HC proximity,INPUT_c6eacce762bc__single_60s,C39,25,42,-3.775561236890601e-05
+Confirmation,HC,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,26,42,-0.0001334398524127
+Confirmation,HC,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,27,42,-0.0002106938908313
+Confirmation,HC,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,28,42,-0.0003909409388682
+Confirmation,HC,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,29,42,-0.0005451950601833
+Confirmation,HC,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,30,42,-0.0007443722755763
+Confirmation,HC,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,31,42,-0.0007948039564383
+Confirmation,HC,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,32,42,-0.0010020814018767
+Confirmation,HC,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,33,42,-0.0011401127547839
+Confirmation,HC,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,34,42,-0.0025995000667041
+Confirmation,HC,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,35,42,-0.0052784516235901
+Confirmation,HC,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,36,42,-0.006076050796972
+Confirmation,HC,HC proximity,INPUT_06992a870751__single_60s,C03,37,42,-0.032777732825742
+Confirmation,HC,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,38,42,-0.0350068789059991
+Confirmation,HC,HC proximity,INPUT_06992a870751__single_120s,C02,39,42,-0.0380561161641321
+Confirmation,HC,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,40,42,-0.1794132754334431
+Confirmation,HC,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,41,42,-0.1815687141874004
+Confirmation,HC,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,42,42,-0.1889986749718533
+Confirmation,HC,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,1,42,0.8944965543132172
+Confirmation,HC,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,2,42,0.8429955142449177
+Confirmation,HC,Corrected composite,INPUT_7ac9990da817__single_120s,C29,3,42,0.8322439882837293
+Confirmation,HC,Corrected composite,INPUT_7ac9990da817__single_60s,C30,4,42,0.7909676789711257
+Confirmation,HC,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,5,42,0.7820995664661458
+Confirmation,HC,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,6,42,0.7415465233198635
+Confirmation,HC,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,7,42,0.4593140342313683
+Confirmation,HC,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,8,42,0.4269044362905463
+Confirmation,HC,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,9,42,0.413482878167237
+Confirmation,HC,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,10,42,0.2445378114077893
+Confirmation,HC,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,11,42,0.2270513489707888
+Confirmation,HC,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,12,42,0.1947559219524075
+Confirmation,HC,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,13,42,0.1928681670784434
+Confirmation,HC,Corrected composite,INPUT_06992a870751__single_60s,C03,14,42,0.1858597770171387
+Confirmation,HC,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,15,42,0.1806376671441843
+Confirmation,HC,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,16,42,0.1646522089158111
+Confirmation,HC,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,17,42,0.1643703671942115
+Confirmation,HC,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,18,42,0.155528612051732
+Confirmation,HC,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,19,42,0.1230754247632462
+Confirmation,HC,Corrected composite,INPUT_247fa7a41115__single_60s,C09,20,42,0.1217234355293583
+Confirmation,HC,Corrected composite,INPUT_247fa7a41115__single_120s,C08,21,42,0.1183524332782503
+Confirmation,HC,Corrected composite,INPUT_b88e224f623e__single_120s,C35,22,42,0.11260806395548
+Confirmation,HC,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,23,42,0.1109620306753435
+Confirmation,HC,Corrected composite,INPUT_b88e224f623e__single_60s,C36,24,42,0.0980267774973738
+Confirmation,HC,Corrected composite,INPUT_681e51a3e788__single_60s,C24,25,42,0.0833988218404304
+Confirmation,HC,Corrected composite,INPUT_681e51a3e788__single_120s,C23,26,42,0.0795105685132631
+Confirmation,HC,Corrected composite,INPUT_99e0186a5200__single_60s,C33,27,42,0.0750593762114265
+Confirmation,HC,Corrected composite,INPUT_99e0186a5200__single_120s,C32,28,42,0.0706052789951757
+Confirmation,HC,Corrected composite,INPUT_06992a870751__single_120s,C02,29,42,0.0680651185257028
+Confirmation,HC,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,30,42,0.0622234647371146
+Confirmation,HC,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,31,42,0.0435337524844292
+Confirmation,HC,Corrected composite,INPUT_115630b2b183__single_60s,C06,32,42,0.0416410342118886
+Confirmation,HC,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,33,42,0.0410675101566737
+Confirmation,HC,Corrected composite,INPUT_115630b2b183__single_120s,C05,34,42,0.0397749950962892
+Confirmation,HC,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,35,42,0.0379266801689673
+Confirmation,HC,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,36,42,0.0336068398912665
+Confirmation,HC,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,37,42,0.0276331144932737
+Confirmation,HC,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,38,42,0.0208967274274829
+Confirmation,HC,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,39,42,0.0125197849081725
+Confirmation,HC,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,40,42,-1.3763308350883006
+Confirmation,HC,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,41,42,-1.4148492090423872
+Confirmation,HC,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,42,42,-1.9454285185988471
+Confirmation,HC,No online gamma,INPUT_54eb3d382e15__single_60s,C15,1,42,0.1648803221957883
+Confirmation,HC,No online gamma,INPUT_54eb3d382e15__single_120s,C14,2,42,0.1557594937811102
+Confirmation,HC,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,3,42,0.1233279763409334
+Confirmation,HC,No online gamma,INPUT_247fa7a41115__single_60s,C09,4,42,0.1219910126791384
+Confirmation,HC,No online gamma,INPUT_247fa7a41115__single_120s,C08,5,42,0.1186101546417581
+Confirmation,HC,No online gamma,INPUT_681e51a3e788__single_60s,C24,6,42,0.0835101685119741
+Confirmation,HC,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,42,0.0816933638096507
+Confirmation,HC,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,8,42,0.0804134971936749
+Confirmation,HC,No online gamma,INPUT_681e51a3e788__single_120s,C23,9,42,0.0796225384894879
+Confirmation,HC,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,10,42,0.0794604038497802
+Confirmation,HC,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,11,42,0.0792312304147
+Confirmation,HC,No online gamma,INPUT_99e0186a5200__single_60s,C33,12,42,0.075182029779645
+Confirmation,HC,No online gamma,INPUT_99e0186a5200__single_120s,C32,13,42,0.0707255910455461
+Confirmation,HC,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,14,42,0.062343780874318
+Confirmation,HC,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,15,42,0.0438192815463286
+Confirmation,HC,No online gamma,INPUT_115630b2b183__single_60s,C06,16,42,0.041696136373223
+Confirmation,HC,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,17,42,0.0411278767229435
+Confirmation,HC,No online gamma,INPUT_115630b2b183__single_120s,C05,18,42,0.0398304587671994
+Confirmation,HC,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,19,42,0.0379862284350964
+Confirmation,HC,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,20,42,0.0337464534219662
+Confirmation,HC,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,21,42,0.0276944265955779
+Confirmation,HC,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,22,42,0.0180259397128554
+Confirmation,HC,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,23,42,0.0136869485432801
+Confirmation,HC,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,24,42,0.0125909227826483
+Confirmation,HC,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,25,42,0.0116053529384299
+Confirmation,HC,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,26,42,0.0105616830648114
+Confirmation,HC,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,27,42,0.0098345894414211
+Confirmation,HC,No online gamma,INPUT_b88e224f623e__single_120s,C35,28,42,0.0041295545717231
+Confirmation,HC,No online gamma,INPUT_c6eacce762bc__single_120s,C38,29,42,0.0016707395451689
+Confirmation,HC,No online gamma,INPUT_b88e224f623e__single_60s,C36,30,42,0.0009135457698527
+Confirmation,HC,No online gamma,INPUT_7ac9990da817__single_120s,C29,31,42,-0.00080376597419
+Confirmation,HC,No online gamma,INPUT_c6eacce762bc__single_60s,C39,32,42,-0.0029580740720883
+Confirmation,HC,No online gamma,INPUT_7ac9990da817__single_60s,C30,33,42,-0.0065406619757236
+Confirmation,HC,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,34,42,-0.0074532519475382
+Confirmation,HC,No online gamma,INPUT_06992a870751__single_60s,C03,35,42,-0.0432244566513132
+Confirmation,HC,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,36,42,-0.0521519631173372
+Confirmation,HC,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,37,42,-0.0530545148240358
+Confirmation,HC,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,38,42,-0.0738444491400418
+Confirmation,HC,No online gamma,INPUT_06992a870751__single_120s,C02,39,42,-0.1672852780687729
+Confirmation,HC,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,40,42,-1.8281471814506889
+Confirmation,HC,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,41,42,-1.849324014575488
+Confirmation,HC,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,42,42,-2.3924688206040017
+Confirmation,HC,No all gamma,INPUT_54eb3d382e15__single_60s,C15,1,42,0.1648805705750839
+Confirmation,HC,No all gamma,INPUT_54eb3d382e15__single_120s,C14,2,42,0.1557605984030472
+Confirmation,HC,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,3,42,0.1236118758029898
+Confirmation,HC,No all gamma,INPUT_247fa7a41115__single_60s,C09,4,42,0.121991535648916
+Confirmation,HC,No all gamma,INPUT_247fa7a41115__single_120s,C08,5,42,0.1186110614571757
+Confirmation,HC,No all gamma,INPUT_681e51a3e788__single_60s,C24,6,42,0.0835103006931174
+Confirmation,HC,No all gamma,INPUT_681e51a3e788__single_120s,C23,7,42,0.0796232233835885
+Confirmation,HC,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,8,42,0.0794606694022519
+Confirmation,HC,No all gamma,INPUT_99e0186a5200__single_60s,C33,9,42,0.0751822956691081
+Confirmation,HC,No all gamma,INPUT_99e0186a5200__single_120s,C32,10,42,0.0707261851306705
+Confirmation,HC,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,11,42,0.0623928061804174
+Confirmation,HC,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,12,42,0.0440873056331374
+Confirmation,HC,No all gamma,INPUT_115630b2b183__single_60s,C06,13,42,0.0416962050460297
+Confirmation,HC,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,14,42,0.0411280110575739
+Confirmation,HC,No all gamma,INPUT_115630b2b183__single_120s,C05,15,42,0.0398308778560016
+Confirmation,HC,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,16,42,0.0379866167199712
+Confirmation,HC,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,17,42,0.0339440451382967
+Confirmation,HC,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,18,42,0.0277256995055647
+Confirmation,HC,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,19,42,0.0180259397128554
+Confirmation,HC,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,20,42,0.0136869485432801
+Confirmation,HC,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,21,42,0.012695886979504
+Confirmation,HC,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,22,42,0.0116053529384299
+Confirmation,HC,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,23,42,0.0105616830648114
+Confirmation,HC,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,24,42,0.0098351143109121
+Confirmation,HC,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,25,42,0.0066899558470753
+Confirmation,HC,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,26,42,0.0056220052751506
+Confirmation,HC,No all gamma,INPUT_b88e224f623e__single_120s,C35,27,42,0.0041295545717231
+Confirmation,HC,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,28,42,0.0038683533372639
+Confirmation,HC,No all gamma,INPUT_c6eacce762bc__single_120s,C38,29,42,0.0016707395451689
+Confirmation,HC,No all gamma,INPUT_b88e224f623e__single_60s,C36,30,42,0.0009135457698527
+Confirmation,HC,No all gamma,INPUT_7ac9990da817__single_120s,C29,31,42,-0.00080376597419
+Confirmation,HC,No all gamma,INPUT_c6eacce762bc__single_60s,C39,32,42,-0.0029580740720883
+Confirmation,HC,No all gamma,INPUT_7ac9990da817__single_60s,C30,33,42,-0.0065406619757236
+Confirmation,HC,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,34,42,-0.0079606157083937
+Confirmation,HC,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,35,42,-0.0102273283238067
+Confirmation,HC,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,36,42,-0.0105026663827272
+Confirmation,HC,No all gamma,INPUT_06992a870751__single_60s,C03,37,42,-0.0432240384661406
+Confirmation,HC,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,38,42,-0.1482003438437522
+Confirmation,HC,No all gamma,INPUT_06992a870751__single_120s,C02,39,42,-0.1672849942249328
+Confirmation,HC,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,40,42,-1.84932340388364
+Confirmation,HC,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,41,42,-1.913052445681996
+Confirmation,HC,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,42,42,-2.3924688206040017
+Confirmation,HC,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.3235507336446871
+Confirmation,HC,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,2,9,0.3206254350256524
+Confirmation,HC,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,3,9,0.3193664952566913
+Confirmation,HC,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,4,9,0.1684262659214547
+Confirmation,HC,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,5,9,0.1676985444024093
+Confirmation,HC,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,6,9,0.1668664507888592
+Confirmation,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,9,0.0813263438931587
+Confirmation,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,8,9,0.081304270374589
+Confirmation,HC,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,9,9,0.078584947800997
+Confirmation,HC,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.2311508568991243
+Confirmation,HC,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,2,9,0.2162941558156278
+Confirmation,HC,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,3,9,0.2070836771688546
+Confirmation,HC,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.1074742521379155
+Confirmation,HC,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,5,9,0.0998709717165752
+Confirmation,HC,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,6,9,0.089676765884496
+Confirmation,HC,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,7,9,0.0460627812745832
+Confirmation,HC,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,8,9,0.0436223838953327
+Confirmation,HC,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,9,9,0.0346762480007563
+Confirmation,MCI,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.0866467693816407
+Confirmation,MCI,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,2,42,0.0797314053156017
+Confirmation,MCI,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,3,42,0.0660762475573154
+Confirmation,MCI,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,4,42,0.0262161395618234
+Confirmation,MCI,HC proximity,INPUT_06992a870751__single_60s,C03,5,42,0.0251224696427369
+Confirmation,MCI,HC proximity,INPUT_06992a870751__single_120s,C02,6,42,0.022084139224129
+Confirmation,MCI,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,7,42,0.0094905536553648
+Confirmation,MCI,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,8,42,0.0073622726684927
+Confirmation,MCI,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,9,42,0.0057261544363
+Confirmation,MCI,HC proximity,INPUT_7ac9990da817__single_120s,C29,10,42,0.0004691147299399
+Confirmation,MCI,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,11,42,0.0002414569982569
+Confirmation,MCI,HC proximity,INPUT_7ac9990da817__single_60s,C30,12,42,0.000227783293563
+Confirmation,MCI,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,13,42,0.0002015857977621
+Confirmation,MCI,HC proximity,INPUT_681e51a3e788__single_120s,C23,14,42,0.0001572526605995
+Confirmation,MCI,HC proximity,INPUT_115630b2b183__single_120s,C05,15,42,0.000112068320104
+Confirmation,MCI,HC proximity,INPUT_c6eacce762bc__single_60s,C39,16,42,9.277552339564954e-05
+Confirmation,MCI,HC proximity,INPUT_b88e224f623e__single_120s,C35,17,42,7.843412381358661e-05
+Confirmation,MCI,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,18,42,8.113619497651658e-06
+Confirmation,MCI,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,19,42,5.309729433189414e-06
+Confirmation,MCI,HC proximity,INPUT_115630b2b183__single_60s,C06,20,42,-2.990058510379812e-05
+Confirmation,MCI,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,21,42,-6.210759498959106e-05
+Confirmation,MCI,HC proximity,INPUT_b88e224f623e__single_60s,C36,22,42,-7.383942080183004e-05
+Confirmation,MCI,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,23,42,-9.978355618026068e-05
+Confirmation,MCI,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,24,42,-0.0001073220993512
+Confirmation,MCI,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,25,42,-0.0004122130710911
+Confirmation,MCI,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,26,42,-0.0005026151778631
+Confirmation,MCI,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,27,42,-0.0006046520012632
+Confirmation,MCI,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,28,42,-0.0006184374897122
+Confirmation,MCI,HC proximity,INPUT_681e51a3e788__single_60s,C24,29,42,-0.0006979371585293
+Confirmation,MCI,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,30,42,-0.0010065041541103
+Confirmation,MCI,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,31,42,-0.0010228244752238
+Confirmation,MCI,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,32,42,-0.0010505000568416
+Confirmation,MCI,HC proximity,INPUT_99e0186a5200__single_120s,C32,33,42,-0.0012560172829821
+Confirmation,MCI,HC proximity,INPUT_c6eacce762bc__single_120s,C38,34,42,-0.0012646201477443
+Confirmation,MCI,HC proximity,INPUT_54eb3d382e15__single_120s,C14,35,42,-0.0013764806689007
+Confirmation,MCI,HC proximity,INPUT_247fa7a41115__single_120s,C08,36,42,-0.0019964858684315
+Confirmation,MCI,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,37,42,-0.0022486330534605
+Confirmation,MCI,HC proximity,INPUT_99e0186a5200__single_60s,C33,38,42,-0.0036204061436193
+Confirmation,MCI,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,39,42,-0.0038161135101727
+Confirmation,MCI,HC proximity,INPUT_247fa7a41115__single_60s,C09,40,42,-0.0039072227459966
+Confirmation,MCI,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,41,42,-0.0043991460140694
+Confirmation,MCI,HC proximity,INPUT_54eb3d382e15__single_60s,C15,42,42,-0.0056224801653837
+Confirmation,MCI,Corrected composite,INPUT_7ac9990da817__single_120s,C29,1,42,1.2909407435756437
+Confirmation,MCI,Corrected composite,INPUT_7ac9990da817__single_60s,C30,2,42,1.2481162625467015
+Confirmation,MCI,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,3,42,1.1899495898993795
+Confirmation,MCI,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,4,42,1.1778282514530671
+Confirmation,MCI,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,5,42,1.1508005216789985
+Confirmation,MCI,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,6,42,1.0784814129830562
+Confirmation,MCI,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,7,42,0.662098496794087
+Confirmation,MCI,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,8,42,0.6554918912713269
+Confirmation,MCI,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,9,42,0.6084216103942571
+Confirmation,MCI,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,10,42,0.5841908915495931
+Confirmation,MCI,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,11,42,0.5585905531701225
+Confirmation,MCI,Corrected composite,INPUT_06992a870751__single_120s,C02,12,42,0.3561350381726918
+Confirmation,MCI,Corrected composite,INPUT_06992a870751__single_60s,C03,13,42,0.3423354056330411
+Confirmation,MCI,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,14,42,0.3014268971441165
+Confirmation,MCI,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,15,42,0.2901450531623451
+Confirmation,MCI,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,16,42,0.2637409672026831
+Confirmation,MCI,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,17,42,0.149104010082055
+Confirmation,MCI,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,18,42,0.1460780797185304
+Confirmation,MCI,Corrected composite,INPUT_b88e224f623e__single_120s,C35,19,42,0.1332497106981495
+Confirmation,MCI,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,20,42,0.1154213777115073
+Confirmation,MCI,Corrected composite,INPUT_b88e224f623e__single_60s,C36,21,42,0.1026751762983568
+Confirmation,MCI,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,22,42,0.0387900067794253
+Confirmation,MCI,Corrected composite,INPUT_115630b2b183__single_120s,C05,23,42,-0.0063255215559633
+Confirmation,MCI,Corrected composite,INPUT_115630b2b183__single_60s,C06,24,42,-0.007307693171296
+Confirmation,MCI,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,25,42,-0.0106324604373793
+Confirmation,MCI,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,26,42,-0.0108882144221142
+Confirmation,MCI,Corrected composite,INPUT_681e51a3e788__single_120s,C23,27,42,-0.014143120049062
+Confirmation,MCI,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,28,42,-0.0152537059266218
+Confirmation,MCI,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,29,42,-0.0162354844730229
+Confirmation,MCI,Corrected composite,INPUT_681e51a3e788__single_60s,C24,30,42,-0.018928214309795
+Confirmation,MCI,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,31,42,-0.0251152605133139
+Confirmation,MCI,Corrected composite,INPUT_99e0186a5200__single_120s,C32,32,42,-0.0294284912111713
+Confirmation,MCI,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,33,42,-0.0388141799517563
+Confirmation,MCI,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,34,42,-0.0437940729191166
+Confirmation,MCI,Corrected composite,INPUT_99e0186a5200__single_60s,C33,35,42,-0.0444289624760543
+Confirmation,MCI,Corrected composite,INPUT_247fa7a41115__single_120s,C08,36,42,-0.0537934551474142
+Confirmation,MCI,Corrected composite,INPUT_247fa7a41115__single_60s,C09,37,42,-0.0659377674523239
+Confirmation,MCI,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,38,42,-0.0716687335544688
+Confirmation,MCI,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,39,42,-0.0737807531430063
+Confirmation,MCI,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,40,42,-0.0787473158439599
+Confirmation,MCI,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,41,42,-0.179575505068431
+Confirmation,MCI,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,42,42,-0.2269011682861383
+Confirmation,MCI,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.1128180317685715
+Confirmation,MCI,No online gamma,INPUT_06992a870751__single_60s,C03,2,42,0.0775435248513784
+Confirmation,MCI,No online gamma,INPUT_06992a870751__single_120s,C02,3,42,0.0674165877872776
+Confirmation,MCI,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,4,42,0.0657913393999533
+Confirmation,MCI,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,5,42,0.0394635083091596
+Confirmation,MCI,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,6,42,0.0335913504921215
+Confirmation,MCI,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,7,42,0.0285815886627052
+Confirmation,MCI,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,8,42,0.0215691431634417
+Confirmation,MCI,No online gamma,INPUT_b88e224f623e__single_120s,C35,9,42,-0.0001585448547608
+Confirmation,MCI,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,10,42,-0.0018941633627691
+Confirmation,MCI,No online gamma,INPUT_b88e224f623e__single_60s,C36,11,42,-0.0028095433574047
+Confirmation,MCI,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,12,42,-0.0038214497154819
+Confirmation,MCI,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,13,42,-0.0051461328035495
+Confirmation,MCI,No online gamma,INPUT_115630b2b183__single_120s,C05,14,42,-0.0061944592188005
+Confirmation,MCI,No online gamma,INPUT_115630b2b183__single_60s,C06,15,42,-0.0071864510690272
+Confirmation,MCI,No online gamma,INPUT_7ac9990da817__single_120s,C29,16,42,-0.0104285571590515
+Confirmation,MCI,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,17,42,-0.0104878186567364
+Confirmation,MCI,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,18,42,-0.0107487459333643
+Confirmation,MCI,No online gamma,INPUT_c6eacce762bc__single_60s,C39,19,42,-0.0123701043593517
+Confirmation,MCI,No online gamma,INPUT_681e51a3e788__single_120s,C23,20,42,-0.0138730859794073
+Confirmation,MCI,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,21,42,-0.0151098405830637
+Confirmation,MCI,No online gamma,INPUT_7ac9990da817__single_60s,C30,22,42,-0.015480900574709
+Confirmation,MCI,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,23,42,-0.0157201401827555
+Confirmation,MCI,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,24,42,-0.0160864984164696
+Confirmation,MCI,No online gamma,INPUT_681e51a3e788__single_60s,C24,25,42,-0.0186719538511112
+Confirmation,MCI,No online gamma,INPUT_c6eacce762bc__single_120s,C38,26,42,-0.01956102473953
+Confirmation,MCI,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,27,42,-0.0248365877539046
+Confirmation,MCI,No online gamma,INPUT_99e0186a5200__single_120s,C32,28,42,-0.0291206454538158
+Confirmation,MCI,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,29,42,-0.0385142233730883
+Confirmation,MCI,No online gamma,INPUT_54eb3d382e15__single_120s,C14,30,42,-0.0432374478396014
+Confirmation,MCI,No online gamma,INPUT_99e0186a5200__single_60s,C33,31,42,-0.0441162001018788
+Confirmation,MCI,No online gamma,INPUT_247fa7a41115__single_120s,C08,32,42,-0.0532123244662772
+Confirmation,MCI,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,33,42,-0.0618490772194067
+Confirmation,MCI,No online gamma,INPUT_247fa7a41115__single_60s,C09,34,42,-0.0653433631594784
+Confirmation,MCI,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,35,42,-0.07107636450009
+Confirmation,MCI,No online gamma,INPUT_54eb3d382e15__single_60s,C15,36,42,-0.0732240857059366
+Confirmation,MCI,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,37,42,-0.0781384984362108
+Confirmation,MCI,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,38,42,-0.080358870812379
+Confirmation,MCI,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,39,42,-0.0899271442640629
+Confirmation,MCI,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,40,42,-0.314781544448843
+Confirmation,MCI,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,41,42,-0.4221471410786407
+Confirmation,MCI,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,42,42,-0.4288557768216544
+Confirmation,MCI,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.1130811899216043
+Confirmation,MCI,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,2,42,0.0900134095921343
+Confirmation,MCI,No all gamma,INPUT_06992a870751__single_60s,C03,3,42,0.0775435248513784
+Confirmation,MCI,No all gamma,INPUT_06992a870751__single_120s,C02,4,42,0.0674173966620617
+Confirmation,MCI,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,5,42,0.0657944747127977
+Confirmation,MCI,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,6,42,0.0394635083091596
+Confirmation,MCI,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,42,0.0317045374998323
+Confirmation,MCI,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,8,42,0.0285815886627052
+Confirmation,MCI,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,9,42,0.0215694581979835
+Confirmation,MCI,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,10,42,0.0009823114100693
+Confirmation,MCI,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,11,42,7.06029824307372e-05
+Confirmation,MCI,No all gamma,INPUT_b88e224f623e__single_120s,C35,12,42,-0.0001585448547608
+Confirmation,MCI,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,13,42,-0.0018941633627691
+Confirmation,MCI,No all gamma,INPUT_b88e224f623e__single_60s,C36,14,42,-0.0028095216561504
+Confirmation,MCI,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,15,42,-0.0038214497154819
+Confirmation,MCI,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,16,42,-0.0051461328035495
+Confirmation,MCI,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,17,42,-0.0054355710664703
+Confirmation,MCI,No all gamma,INPUT_115630b2b183__single_120s,C05,18,42,-0.0061941878526482
+Confirmation,MCI,No all gamma,INPUT_115630b2b183__single_60s,C06,19,42,-0.0071850645189377
+Confirmation,MCI,No all gamma,INPUT_7ac9990da817__single_120s,C29,20,42,-0.0104285571590515
+Confirmation,MCI,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,21,42,-0.0104873180988096
+Confirmation,MCI,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,22,42,-0.0105668312114109
+Confirmation,MCI,No all gamma,INPUT_c6eacce762bc__single_60s,C39,23,42,-0.0123701043593517
+Confirmation,MCI,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,24,42,-0.012435668179743
+Confirmation,MCI,No all gamma,INPUT_681e51a3e788__single_120s,C23,25,42,-0.0138725579886237
+Confirmation,MCI,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,26,42,-0.0151097537497987
+Confirmation,MCI,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,27,42,-0.0151746723018928
+Confirmation,MCI,No all gamma,INPUT_7ac9990da817__single_60s,C30,28,42,-0.015480900574709
+Confirmation,MCI,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,29,42,-0.0157201401827555
+Confirmation,MCI,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,30,42,-0.0160858579029002
+Confirmation,MCI,No all gamma,INPUT_681e51a3e788__single_60s,C24,31,42,-0.0186692034230924
+Confirmation,MCI,No all gamma,INPUT_c6eacce762bc__single_120s,C38,32,42,-0.01956102473953
+Confirmation,MCI,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,33,42,-0.0246365599561001
+Confirmation,MCI,No all gamma,INPUT_99e0186a5200__single_120s,C32,34,42,-0.0291195343701003
+Confirmation,MCI,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,35,42,-0.0385375804297843
+Confirmation,MCI,No all gamma,INPUT_54eb3d382e15__single_120s,C14,36,42,-0.0432363746458921
+Confirmation,MCI,No all gamma,INPUT_99e0186a5200__single_60s,C33,37,42,-0.0441150322248808
+Confirmation,MCI,No all gamma,INPUT_247fa7a41115__single_120s,C08,38,42,-0.0532090579518404
+Confirmation,MCI,No all gamma,INPUT_247fa7a41115__single_60s,C09,39,42,-0.0653411132722229
+Confirmation,MCI,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,40,42,-0.0708872536830819
+Confirmation,MCI,No all gamma,INPUT_54eb3d382e15__single_60s,C15,41,42,-0.0732187284749247
+Confirmation,MCI,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,42,42,-0.0777251574493698
+Confirmation,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.1827715427454119
+Confirmation,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,2,9,0.1618298185738705
+Confirmation,MCI,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,3,9,0.1335954581692009
+Confirmation,MCI,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,4,9,0.0833485008956108
+Confirmation,MCI,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,5,9,0.0666920159962747
+Confirmation,MCI,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,6,9,0.0392633146837667
+Confirmation,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,7,9,0.0355285087617452
+Confirmation,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,8,9,0.0218753120627294
+Confirmation,MCI,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,9,9,0.0023598048709683
+Confirmation,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.1567472946917849
+Confirmation,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,2,9,0.1352556615556827
+Confirmation,MCI,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,3,9,0.131388350942303
+Confirmation,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.0750077183677953
+Confirmation,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,5,9,0.0571656020164117
+Confirmation,MCI,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,6,9,0.056183076563481
+Confirmation,MCI,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,7,9,0.0349293589984856
+Confirmation,MCI,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,8,9,0.0216457911307033
+Confirmation,MCI,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,9,9,0.0208232925625582
+Confirmation,AD,HC proximity,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.0730797125586619
+Confirmation,AD,HC proximity,INPUT_2eb348a0ebac__single_120s,C11,2,42,0.0728867450758963
+Confirmation,AD,HC proximity,INPUT_2eb348a0ebac__single_60s,C12,3,42,0.0647241721631948
+Confirmation,AD,HC proximity,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,4,42,0.0187821240745002
+Confirmation,AD,HC proximity,INPUT_06992a870751__single_120s,C02,5,42,0.0172495063813992
+Confirmation,AD,HC proximity,INPUT_06992a870751__single_60s,C03,6,42,0.0147653534193576
+Confirmation,AD,HC proximity,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,42,0.0040690381481818
+Confirmation,AD,HC proximity,INPUT_ee9c0709ed3a__single_120s,C41,8,42,0.0031497167896069
+Confirmation,AD,HC proximity,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,9,42,0.0017978053665747
+Confirmation,AD,HC proximity,INPUT_ee9c0709ed3a__single_60s,C42,10,42,0.0017247932727751
+Confirmation,AD,HC proximity,INPUT_c6eacce762bc__single_60s,C39,11,42,0.000564726169333
+Confirmation,AD,HC proximity,INPUT_5e4acc0b046b__single_120s,C17,12,42,0.0004408564708694
+Confirmation,AD,HC proximity,INPUT_7ac9990da817__single_60s,C30,13,42,0.0003874419282129
+Confirmation,AD,HC proximity,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,14,42,0.0002205970188548
+Confirmation,AD,HC proximity,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,15,42,-7.303986958231978e-05
+Confirmation,AD,HC proximity,INPUT_b88e224f623e__single_120s,C35,16,42,-0.0004932756608407
+Confirmation,AD,HC proximity,INPUT_6015aecbcb0d__single_120s,C20,17,42,-0.0005619112467483
+Confirmation,AD,HC proximity,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,18,42,-0.0007722990054911
+Confirmation,AD,HC proximity,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,19,42,-0.000878573229068
+Confirmation,AD,HC proximity,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,20,42,-0.0008841650605602
+Confirmation,AD,HC proximity,INPUT_115630b2b183__single_120s,C05,21,42,-0.0009085176548208
+Confirmation,AD,HC proximity,INPUT_b88e224f623e__single_60s,C36,22,42,-0.0009688409899487
+Confirmation,AD,HC proximity,INPUT_5e4acc0b046b__single_60s,C18,23,42,-0.0010025063459574
+Confirmation,AD,HC proximity,INPUT_115630b2b183__single_60s,C06,24,42,-0.0010025683864667
+Confirmation,AD,HC proximity,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,25,42,-0.0012760815626474
+Confirmation,AD,HC proximity,INPUT_6015aecbcb0d__single_60s,C21,26,42,-0.0014418519404266
+Confirmation,AD,HC proximity,INPUT_6f89ad1e6f78__single_120s,C26,27,42,-0.0016687084215855
+Confirmation,AD,HC proximity,INPUT_c6eacce762bc__single_120s,C38,28,42,-0.0017337261910294
+Confirmation,AD,HC proximity,INPUT_7ac9990da817__single_120s,C29,29,42,-0.0017435109102411
+Confirmation,AD,HC proximity,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,30,42,-0.0020218218923484
+Confirmation,AD,HC proximity,INPUT_681e51a3e788__single_120s,C23,31,42,-0.0020476329288686
+Confirmation,AD,HC proximity,INPUT_681e51a3e788__single_60s,C24,32,42,-0.0021963222420743
+Confirmation,AD,HC proximity,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,33,42,-0.0024091102913111
+Confirmation,AD,HC proximity,INPUT_6f89ad1e6f78__single_60s,C27,34,42,-0.0025684231604756
+Confirmation,AD,HC proximity,INPUT_99e0186a5200__single_120s,C32,35,42,-0.0030226853440787
+Confirmation,AD,HC proximity,INPUT_99e0186a5200__single_60s,C33,36,42,-0.0043855680049856
+Confirmation,AD,HC proximity,INPUT_54eb3d382e15__single_120s,C14,37,42,-0.0050148378679427
+Confirmation,AD,HC proximity,INPUT_54eb3d382e15__single_60s,C15,38,42,-0.0050579399337466
+Confirmation,AD,HC proximity,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,39,42,-0.0051175486098319
+Confirmation,AD,HC proximity,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,40,42,-0.0065042740989526
+Confirmation,AD,HC proximity,INPUT_247fa7a41115__single_60s,C09,41,42,-0.0078032995275572
+Confirmation,AD,HC proximity,INPUT_247fa7a41115__single_120s,C08,42,42,-0.0079890646614595
+Confirmation,AD,Corrected composite,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.976494678289082
+Confirmation,AD,Corrected composite,INPUT_2eb348a0ebac__single_120s,C11,2,42,0.9664394860444682
+Confirmation,AD,Corrected composite,INPUT_2eb348a0ebac__single_60s,C12,3,42,0.8640816224916185
+Confirmation,AD,Corrected composite,INPUT_7ac9990da817__single_60s,C30,4,42,0.6501870942534459
+Confirmation,AD,Corrected composite,INPUT_7ac9990da817__single_120s,C29,5,42,0.6442401778677177
+Confirmation,AD,Corrected composite,INPUT_c6eacce762bc__single_60s,C39,6,42,0.5965183752411531
+Confirmation,AD,Corrected composite,INPUT_c6eacce762bc__single_120s,C38,7,42,0.5878304413798233
+Confirmation,AD,Corrected composite,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,8,42,0.4821418821594184
+Confirmation,AD,Corrected composite,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,9,42,0.4189462298046703
+Confirmation,AD,Corrected composite,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,10,42,0.3967374855027149
+Confirmation,AD,Corrected composite,INPUT_5e4acc0b046b__single_120s,C17,11,42,0.3695536277837395
+Confirmation,AD,Corrected composite,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,12,42,0.3389983148100194
+Confirmation,AD,Corrected composite,INPUT_5e4acc0b046b__single_60s,C18,13,42,0.331056340131852
+Confirmation,AD,Corrected composite,INPUT_06992a870751__single_120s,C02,14,42,0.2980225349550023
+Confirmation,AD,Corrected composite,INPUT_06992a870751__single_60s,C03,15,42,0.2592202587721741
+Confirmation,AD,Corrected composite,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,16,42,0.2059687836146977
+Confirmation,AD,Corrected composite,INPUT_6015aecbcb0d__single_120s,C20,17,42,0.1743182814484412
+Confirmation,AD,Corrected composite,INPUT_6015aecbcb0d__single_60s,C21,18,42,0.1425261214427578
+Confirmation,AD,Corrected composite,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,19,42,0.1121114687740113
+Confirmation,AD,Corrected composite,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,20,42,0.1076427330273642
+Confirmation,AD,Corrected composite,INPUT_ee9c0709ed3a__single_120s,C41,21,42,0.0754913146956216
+Confirmation,AD,Corrected composite,INPUT_b88e224f623e__single_120s,C35,22,42,0.074138726528498
+Confirmation,AD,Corrected composite,INPUT_ee9c0709ed3a__single_60s,C42,23,42,0.0547866635019023
+Confirmation,AD,Corrected composite,INPUT_b88e224f623e__single_60s,C36,24,42,0.0522207791828098
+Confirmation,AD,Corrected composite,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,25,42,-0.0070645616680496
+Confirmation,AD,Corrected composite,INPUT_115630b2b183__single_120s,C05,26,42,-0.0077441875184829
+Confirmation,AD,Corrected composite,INPUT_115630b2b183__single_60s,C06,27,42,-0.0082094364425856
+Confirmation,AD,Corrected composite,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,28,42,-0.0111135660636871
+Confirmation,AD,Corrected composite,INPUT_6f89ad1e6f78__single_120s,C26,29,42,-0.0156565381404895
+Confirmation,AD,Corrected composite,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,30,42,-0.0167841158159986
+Confirmation,AD,Corrected composite,INPUT_681e51a3e788__single_120s,C23,31,42,-0.0180287619306754
+Confirmation,AD,Corrected composite,INPUT_681e51a3e788__single_60s,C24,32,42,-0.0186322261521831
+Confirmation,AD,Corrected composite,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,33,42,-0.0212947328980613
+Confirmation,AD,Corrected composite,INPUT_6f89ad1e6f78__single_60s,C27,34,42,-0.0244262377932025
+Confirmation,AD,Corrected composite,INPUT_99e0186a5200__single_120s,C32,35,42,-0.028772607783829
+Confirmation,AD,Corrected composite,INPUT_99e0186a5200__single_60s,C33,36,42,-0.0421858803462937
+Confirmation,AD,Corrected composite,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,37,42,-0.0450753646912583
+Confirmation,AD,Corrected composite,INPUT_54eb3d382e15__single_60s,C15,38,42,-0.0456427383970656
+Confirmation,AD,Corrected composite,INPUT_54eb3d382e15__single_120s,C14,39,42,-0.0466153118423381
+Confirmation,AD,Corrected composite,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,40,42,-0.0591925737495437
+Confirmation,AD,Corrected composite,INPUT_247fa7a41115__single_60s,C09,41,42,-0.0771847498578856
+Confirmation,AD,Corrected composite,INPUT_247fa7a41115__single_120s,C08,42,42,-0.0776212822803067
+Confirmation,AD,No online gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,1,42,0.6714526877538083
+Confirmation,AD,No online gamma,INPUT_2eb348a0ebac__single_120s,C11,2,42,0.6556626248930391
+Confirmation,AD,No online gamma,INPUT_2eb348a0ebac__single_60s,C12,3,42,0.5689923656859481
+Confirmation,AD,No online gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,4,42,0.2026925373940506
+Confirmation,AD,No online gamma,INPUT_06992a870751__single_120s,C02,5,42,0.1612760769861992
+Confirmation,AD,No online gamma,INPUT_06992a870751__single_60s,C03,6,42,0.1330404053730127
+Confirmation,AD,No online gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,42,0.0624951757025523
+Confirmation,AD,No online gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,8,42,0.0554274351678304
+Confirmation,AD,No online gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,9,42,0.0468296391250016
+Confirmation,AD,No online gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,10,42,0.0437430579391241
+Confirmation,AD,No online gamma,INPUT_ee9c0709ed3a__single_120s,C41,11,42,0.0289246968502489
+Confirmation,AD,No online gamma,INPUT_ee9c0709ed3a__single_60s,C42,12,42,0.0145700467313977
+Confirmation,AD,No online gamma,INPUT_5e4acc0b046b__single_120s,C17,13,42,0.0085286802640249
+Confirmation,AD,No online gamma,INPUT_c6eacce762bc__single_60s,C39,14,42,0.001076650465662
+Confirmation,AD,No online gamma,INPUT_7ac9990da817__single_60s,C30,15,42,-8.639523318876123e-05
+Confirmation,AD,No online gamma,INPUT_6015aecbcb0d__single_120s,C20,16,42,-0.0033696280782408
+Confirmation,AD,No online gamma,INPUT_b88e224f623e__single_120s,C35,17,42,-0.0037481156139483
+Confirmation,AD,No online gamma,INPUT_5e4acc0b046b__single_60s,C18,18,42,-0.0042384627952905
+Confirmation,AD,No online gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,19,42,-0.0070186544058947
+Confirmation,AD,No online gamma,INPUT_115630b2b183__single_120s,C05,20,42,-0.0076961062535952
+Confirmation,AD,No online gamma,INPUT_b88e224f623e__single_60s,C36,21,42,-0.0078696071260668
+Confirmation,AD,No online gamma,INPUT_115630b2b183__single_60s,C06,22,42,-0.0081653306066965
+Confirmation,AD,No online gamma,INPUT_6015aecbcb0d__single_60s,C21,23,42,-0.0110095742447033
+Confirmation,AD,No online gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,24,42,-0.0110658827056318
+Confirmation,AD,No online gamma,INPUT_6f89ad1e6f78__single_120s,C26,25,42,-0.0156084266162265
+Confirmation,AD,No online gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,26,42,-0.0166920356613032
+Confirmation,AD,No online gamma,INPUT_681e51a3e788__single_120s,C23,27,42,-0.0179324296415877
+Confirmation,AD,No online gamma,INPUT_681e51a3e788__single_60s,C24,28,42,-0.0185446213201918
+Confirmation,AD,No online gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,29,42,-0.0212001074649593
+Confirmation,AD,No online gamma,INPUT_c6eacce762bc__single_120s,C38,30,42,-0.0216503941413439
+Confirmation,AD,No online gamma,INPUT_7ac9990da817__single_120s,C29,31,42,-0.0217171885677358
+Confirmation,AD,No online gamma,INPUT_6f89ad1e6f78__single_60s,C27,32,42,-0.0243742431195713
+Confirmation,AD,No online gamma,INPUT_99e0186a5200__single_120s,C32,33,42,-0.0286776167574096
+Confirmation,AD,No online gamma,INPUT_99e0186a5200__single_60s,C33,34,42,-0.0420877731422472
+Confirmation,AD,No online gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,35,42,-0.044887614781982
+Confirmation,AD,No online gamma,INPUT_54eb3d382e15__single_60s,C15,36,42,-0.0454688486723526
+Confirmation,AD,No online gamma,INPUT_54eb3d382e15__single_120s,C14,37,42,-0.0464202754930202
+Confirmation,AD,No online gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,38,42,-0.0589848899162517
+Confirmation,AD,No online gamma,INPUT_247fa7a41115__single_60s,C09,39,42,-0.0769993748521098
+Confirmation,AD,No online gamma,INPUT_247fa7a41115__single_120s,C08,40,42,-0.0774073531193993
+Confirmation,AD,No online gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,41,42,-0.1612325486837129
+Confirmation,AD,No online gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,42,42,-0.1695413977726538
+Confirmation,AD,No all gamma,INPUT_2eb348a0ebac__single_120s,C11,1,42,0.6556628408044618
+Confirmation,AD,No all gamma,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,2,42,0.648685969602032
+Confirmation,AD,No all gamma,INPUT_2eb348a0ebac__single_60s,C12,3,42,0.5689925778339561
+Confirmation,AD,No all gamma,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,4,42,0.1745870784342618
+Confirmation,AD,No all gamma,INPUT_06992a870751__single_120s,C02,5,42,0.1612761686183859
+Confirmation,AD,No all gamma,INPUT_06992a870751__single_60s,C03,6,42,0.1330404915112614
+Confirmation,AD,No all gamma,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,7,42,0.0384075128593146
+Confirmation,AD,No all gamma,INPUT_ee9c0709ed3a__single_120s,C41,8,42,0.0289247228314834
+Confirmation,AD,No all gamma,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,9,42,0.0194073443109188
+Confirmation,AD,No all gamma,INPUT_ee9c0709ed3a__single_60s,C42,10,42,0.0145700822811084
+Confirmation,AD,No all gamma,INPUT_5e4acc0b046b__single_120s,C17,11,42,0.0085286802640249
+Confirmation,AD,No all gamma,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,12,42,0.00323991973629
+Confirmation,AD,No all gamma,INPUT_c6eacce762bc__single_60s,C39,13,42,0.001076650465662
+Confirmation,AD,No all gamma,INPUT_7ac9990da817__single_60s,C30,14,42,-8.639523318876123e-05
+Confirmation,AD,No all gamma,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,15,42,-0.0001334705997356
+Confirmation,AD,No all gamma,INPUT_6015aecbcb0d__single_120s,C20,16,42,-0.0033696280782408
+Confirmation,AD,No all gamma,INPUT_b88e224f623e__single_120s,C35,17,42,-0.0037481156139483
+Confirmation,AD,No all gamma,INPUT_5e4acc0b046b__single_60s,C18,18,42,-0.0042384627952905
+Confirmation,AD,No all gamma,INPUT_115630b2b183__repeated_3x60s_on_30s_off,C04,19,42,-0.0070371228568213
+Confirmation,AD,No all gamma,INPUT_115630b2b183__single_120s,C05,20,42,-0.0076952716014017
+Confirmation,AD,No all gamma,INPUT_b88e224f623e__single_60s,C36,21,42,-0.0078696055646243
+Confirmation,AD,No all gamma,INPUT_115630b2b183__single_60s,C06,22,42,-0.0081650307170221
+Confirmation,AD,No all gamma,INPUT_7ac9990da817__repeated_3x60s_on_30s_off,C28,23,42,-0.0108010553276955
+Confirmation,AD,No all gamma,INPUT_6015aecbcb0d__single_60s,C21,24,42,-0.0110095742447033
+Confirmation,AD,No all gamma,INPUT_6f89ad1e6f78__repeated_3x60s_on_30s_off,C25,25,42,-0.0110702807192472
+Confirmation,AD,No all gamma,INPUT_c6eacce762bc__repeated_3x60s_on_30s_off,C37,26,42,-0.0117435836007801
+Confirmation,AD,No all gamma,INPUT_6f89ad1e6f78__single_120s,C26,27,42,-0.0156076465943492
+Confirmation,AD,No all gamma,INPUT_681e51a3e788__repeated_3x60s_on_30s_off,C22,28,42,-0.0167238142383563
+Confirmation,AD,No all gamma,INPUT_681e51a3e788__single_120s,C23,29,42,-0.0179307636952056
+Confirmation,AD,No all gamma,INPUT_681e51a3e788__single_60s,C24,30,42,-0.0185440215475357
+Confirmation,AD,No all gamma,INPUT_99e0186a5200__repeated_3x60s_on_30s_off,C31,31,42,-0.0211930595553914
+Confirmation,AD,No all gamma,INPUT_c6eacce762bc__single_120s,C38,32,42,-0.0216503941413439
+Confirmation,AD,No all gamma,INPUT_7ac9990da817__single_120s,C29,33,42,-0.0217171885677358
+Confirmation,AD,No all gamma,INPUT_6f89ad1e6f78__single_60s,C27,34,42,-0.0243741513785925
+Confirmation,AD,No all gamma,INPUT_99e0186a5200__single_120s,C32,35,42,-0.0286760589164202
+Confirmation,AD,No all gamma,INPUT_99e0186a5200__single_60s,C33,36,42,-0.0420875902754992
+Confirmation,AD,No all gamma,INPUT_54eb3d382e15__repeated_3x60s_on_30s_off,C13,37,42,-0.0449221658190944
+Confirmation,AD,No all gamma,INPUT_54eb3d382e15__single_60s,C15,38,42,-0.0454674982947218
+Confirmation,AD,No all gamma,INPUT_54eb3d382e15__single_120s,C14,39,42,-0.0464169441199923
+Confirmation,AD,No all gamma,INPUT_247fa7a41115__repeated_3x60s_on_30s_off,C07,40,42,-0.0589316827921355
+Confirmation,AD,No all gamma,INPUT_247fa7a41115__single_60s,C09,41,42,-0.076999010815301
+Confirmation,AD,No all gamma,INPUT_247fa7a41115__single_120s,C08,42,42,-0.0774042521217606
+Confirmation,AD,PLV 10 Hz,INPUT_2eb348a0ebac__single_120s,C11,1,9,0.1506125639245932
+Confirmation,AD,PLV 10 Hz,INPUT_2eb348a0ebac__single_60s,C12,2,9,0.1499575829972764
+Confirmation,AD,PLV 10 Hz,INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off,C10,3,9,0.1434301931720685
+Confirmation,AD,PLV 10 Hz,INPUT_06992a870751__single_60s,C03,4,9,0.0605048560713504
+Confirmation,AD,PLV 10 Hz,INPUT_06992a870751__single_120s,C02,5,9,0.0582717090505105
+Confirmation,AD,PLV 10 Hz,INPUT_06992a870751__repeated_3x60s_on_30s_off,C01,6,9,0.0555874305190044
+Confirmation,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__single_120s,C41,7,9,0.0197161360243303
+Confirmation,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__single_60s,C42,8,9,0.0184127690284057
+Confirmation,AD,PLV 10 Hz,INPUT_ee9c0709ed3a__repeated_3x60s_on_30s_off,C40,9,9,0.0163561499728491
+Confirmation,AD,PLV 40 Hz,INPUT_5e4acc0b046b__single_120s,C17,1,9,0.1882099057296779
+Confirmation,AD,PLV 40 Hz,INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off,C16,2,9,0.1825769635652824
+Confirmation,AD,PLV 40 Hz,INPUT_5e4acc0b046b__single_60s,C18,3,9,0.1685575227790962
+Confirmation,AD,PLV 40 Hz,INPUT_6015aecbcb0d__single_120s,C20,4,9,0.0841075406504765
+Confirmation,AD,PLV 40 Hz,INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off,C19,5,9,0.0814612798260574
+Confirmation,AD,PLV 40 Hz,INPUT_6015aecbcb0d__single_60s,C21,6,9,0.0679827425421873
+Confirmation,AD,PLV 40 Hz,INPUT_b88e224f623e__repeated_3x60s_on_30s_off,C34,7,9,0.0309639765843747
+Confirmation,AD,PLV 40 Hz,INPUT_b88e224f623e__single_120s,C35,8,9,0.0307700010497637
+Confirmation,AD,PLV 40 Hz,INPUT_b88e224f623e__single_60s,C36,9,9,0.0212736922008994

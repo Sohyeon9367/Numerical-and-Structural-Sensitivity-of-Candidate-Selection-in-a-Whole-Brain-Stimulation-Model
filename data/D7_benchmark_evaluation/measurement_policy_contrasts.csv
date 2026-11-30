@@ -1,0 +1,9 @@
+endpoint,contrast,n,mean,CI95_low,CI95_high,CI97_5_low,CI97_5_high,different_choices,positive_case_means,negative_case_means,zero_case_means,inferential_status
+spectral,refinement_minus_fast2,24,0.0039653459323198,0.0,0.009073190670316688,0.0,0.010189290321856113,3,3,0,21,two planned primary contrasts
+spectral,fast4_minus_refinement,24,-0.002587574946458178,-0.005499419992727475,-0.0001491021810702967,-0.006018857339638814,9.966138607973137e-05,9,2,7,15,two planned primary contrasts
+common50_global,refinement_minus_fast2,24,-0.002089961609794663,-0.006163441128661108,7.768093629206831e-06,-0.006269933379969172,7.8166442143922e-06,3,1,2,21,exploratory definition sensitivity; pointwise across endpoints
+common50_global,fast4_minus_refinement,24,0.0005884219638225049,-0.0015045628982992443,0.003505608794826968,-0.0016341481564282826,0.003900100345348746,6,2,4,18,exploratory definition sensitivity; pointwise across endpoints
+common50_normalized_mean,refinement_minus_fast2,24,0.0,0.0,0.0,0.0,0.0,0,0,0,24,exploratory definition sensitivity; pointwise across endpoints
+common50_normalized_mean,fast4_minus_refinement,24,0.002960953211285904,-0.003230444331825127,0.011930365546332197,-0.003735290498089947,0.012946823530343841,9,3,6,15,exploratory definition sensitivity; pointwise across endpoints
+common50_mean_log,refinement_minus_fast2,24,-0.002464672139878234,-0.0073915632594218515,0.0,-0.007394016419634703,0.0,2,0,2,22,exploratory definition sensitivity; pointwise across endpoints
+common50_mean_log,fast4_minus_refinement,24,0.00038509112691748754,-0.0014760716515705308,0.0026166046222062243,-0.0017188170464572869,0.002990191806839479,7,3,4,17,exploratory definition sensitivity; pointwise across endpoints

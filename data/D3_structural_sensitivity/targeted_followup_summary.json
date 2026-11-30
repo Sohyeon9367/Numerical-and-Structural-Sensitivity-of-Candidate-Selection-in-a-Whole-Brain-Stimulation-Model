@@ -1,0 +1,18 @@
+{
+  "case": "MCI:1",
+  "requests": 30,
+  "selection_paths": 2,
+  "evaluation_paths": 8,
+  "quarter_mean": 0.012492667204510085,
+  "fine_mean": 0.01053849070253679,
+  "quarter_MCSE": 0.007313406747750211,
+  "fine_MCSE": 0.006255960809322925,
+  "positive_fine_paths": 4,
+  "refined_commitment_retained": false,
+  "fine_selection_winner": "INPUT_6f89ad1e6f78__single_60s",
+  "fixed_original_choices_retained_for_contrasts": true,
+  "new_confirmatory_intervals": false,
+  "scope": "Post hoc case selected because the two policies differed; original observed paths reused; no independent replication.",
+  "complete_declared_task_list": true,
+  "original_seed_and_template_pairing_verified": true
+}

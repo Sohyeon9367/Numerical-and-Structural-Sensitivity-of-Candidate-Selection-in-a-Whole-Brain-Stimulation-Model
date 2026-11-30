@@ -1,0 +1,218 @@
+[
+  {
+    "endpoint": "common50_global",
+    "contrast": "fast4_minus_refinement",
+    "mean": 0.0005884219638225061,
+    "CI95": [
+      -0.0015045628982992502,
+      0.0035056087948269776
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.0016341481564282952,
+      0.0039001003453487614
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "common50_global",
+    "contrast": "refinement_minus_fast2",
+    "mean": -0.0020899616097946644,
+    "CI95": [
+      -0.006163441128661111,
+      7.76809362920683e-06
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.006269933379969175,
+      7.816644214392199e-06
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "common50_mean_log",
+    "contrast": "fast4_minus_refinement",
+    "mean": 0.00038509112691748347,
+    "CI95": [
+      -0.0014760716515705473,
+      0.002616604622206227
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.0017188170464573008,
+      0.002990191806839491
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "common50_mean_log",
+    "contrast": "refinement_minus_fast2",
+    "mean": -0.0024646721398782372,
+    "CI95": [
+      -0.00739156325942186,
+      0.0
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.007394016419634712,
+      0.0
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "common50_normalized_mean",
+    "contrast": "fast4_minus_refinement",
+    "mean": 0.0029609532112858925,
+    "CI95": [
+      -0.00323044433182514,
+      0.011930365546332193
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.003735290498089961,
+      0.012946823530343836
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "common50_normalized_mean",
+    "contrast": "refinement_minus_fast2",
+    "mean": 0.0,
+    "CI95": [
+      0.0,
+      0.0
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      0.0,
+      0.0
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "locking_10",
+    "contrast": "fast4_minus_refinement",
+    "mean": -0.0005065679983408439,
+    "CI95": [
+      -0.0015197039950225315,
+      0.0
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.0015197039950225315,
+      0.0
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "locking_10",
+    "contrast": "refinement_minus_fast2",
+    "mean": 0.0009751919060178834,
+    "CI95": [
+      0.0,
+      0.0029255757180536497
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      0.0,
+      0.0029255757180536497
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "locking_40",
+    "contrast": "fast4_minus_refinement",
+    "mean": 0.0,
+    "CI95": [
+      0.0,
+      0.0
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      0.0,
+      0.0
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "locking_40",
+    "contrast": "refinement_minus_fast2",
+    "mean": 0.0,
+    "CI95": [
+      0.0,
+      0.0
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      0.0,
+      0.0
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "secondary exploratory endpoint; intervals pointwise across endpoints",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "spectral",
+    "contrast": "fast4_minus_refinement",
+    "mean": -0.002587574946458187,
+    "CI95": [
+      -0.005499419992727495,
+      -0.000149102181070304
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      -0.006018857339638822,
+      9.966138607973178e-05
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "two planned primary spectral contrasts",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  },
+  {
+    "endpoint": "spectral",
+    "contrast": "refinement_minus_fast2",
+    "mean": 0.0039653459323198085,
+    "CI95": [
+      0.0,
+      0.009073190670316705
+    ],
+    "familywise_two_contrasts_CI97_5": [
+      0.0,
+      0.01018929032185613
+    ],
+    "draws": 10000,
+    "seed": 2026111191,
+    "multiplicity_family": "two planned primary spectral contrasts",
+    "unit": "virtual realization; conditional on the fixed synthetic model",
+    "n": 24
+  }
+]

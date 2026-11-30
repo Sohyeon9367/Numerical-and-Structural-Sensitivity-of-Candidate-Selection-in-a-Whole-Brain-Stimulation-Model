@@ -1,0 +1,19 @@
+﻿Component,HC,MCI,AD
+during_recovery,1.32 × 10⁻²,3.71 × 10⁻²,1.99 × 10⁻²
+gamma_entrainment_during,5.04 × 10⁻²,2.37 × 10⁻²,4.43 × 10⁻²
+FC_recovery_during,1.17 × 10⁻³,1.48 × 10⁻³,2.16 × 10⁻³
+hypersynchrony_during,1.00 × 10⁰,1.00 × 10⁰,1.00 × 10⁰
+off_target_field_penalty,6.86 × 10⁻²,6.86 × 10⁻²,6.86 × 10⁻²
+immediate_post_recovery,2.11 × 10⁻²,5.67 × 10⁻²,5.03 × 10⁻²
+post_30s_recovery,2.01 × 10⁻²,6.17 × 10⁻²,3.81 × 10⁻²
+immediate_post_hypersynchrony,1.00 × 10⁰,1.00 × 10⁰,1.00 × 10⁰
+rebound_penalty,1.28 × 10⁻³,4.54 × 10⁻⁴,7.25 × 10⁻⁴
+post_60s_recovery,1.27 × 10⁻²,4.75 × 10⁻²,3.35 × 10⁻²
+post_120s_recovery,2.29 × 10⁻²,3.33 × 10⁻²,4.28 × 10⁻²
+late_post_recovery,9.76 × 10⁻³,4.80 × 10⁻²,2.08 × 10⁻²
+late_retained_recovery,1.32 × 10⁻²,3.71 × 10⁻²,1.99 × 10⁻²
+late_post_hypersynchrony,1.00 × 10⁰,1.00 × 10⁰,1.00 × 10⁰
+decay_penalty,3.55 × 10⁻⁵,1.76 × 10⁻⁴,8.43 × 10⁻⁵
+cumulative_gain_across_blocks,5.04 × 10⁻²,2.37 × 10⁻²,4.43 × 10⁻²
+off_retained_entrainment,5.04 × 10⁻²,2.37 × 10⁻²,4.43 × 10⁻²
+fatigue_or_desensitization_index,5.04 × 10⁻²,2.37 × 10⁻²,4.43 × 10⁻²

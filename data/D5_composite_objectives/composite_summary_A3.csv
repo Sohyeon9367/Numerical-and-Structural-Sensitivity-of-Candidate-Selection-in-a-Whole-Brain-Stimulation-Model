@@ -1,0 +1,6 @@
+﻿Population,N,Feature,Partial r,p
+Greek AD,36,−log ratio,0.02,1.00
+Greek AD,36,Proximity g,0.08,0.68
+Czech AD,57,−log ratio,0.38,0.01
+Czech AD,57,Proximity g,0.37,0.01
+Healthy Leipzig,201,Proximity g,−0.06,0.42 raw

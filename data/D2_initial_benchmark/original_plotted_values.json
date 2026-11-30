@@ -1,0 +1,2601 @@
+[
+  {
+    "figure": 2,
+    "key": "HC_0",
+    "score": 7.606019356765081e-05
+  },
+  {
+    "figure": 2,
+    "key": "HC_1",
+    "score": 0.0392142024426629
+  },
+  {
+    "figure": 2,
+    "key": "MCI_0",
+    "score": 0.1860477723994893
+  },
+  {
+    "figure": 2,
+    "key": "MCI_1",
+    "score": 0.0028049292158212
+  },
+  {
+    "figure": 2,
+    "key": "mild_AD_0",
+    "score": 0.1074668832018203
+  },
+  {
+    "figure": 2,
+    "key": "moderate_AD_0",
+    "score": 0.0416995810406254
+  },
+  {
+    "figure": 2,
+    "key": "1/HC_0",
+    "target": 0.367542674504126,
+    "non_target": 0.4580355668403341
+  },
+  {
+    "figure": 2,
+    "key": "1/HC_1",
+    "target": 0.2879180346339559,
+    "non_target": 0.2904234579804351
+  },
+  {
+    "figure": 2,
+    "key": "1/MCI_0",
+    "target": 0.2406490863295618,
+    "non_target": 0.3617008652350272
+  },
+  {
+    "figure": 2,
+    "key": "1/MCI_1",
+    "target": 0.1248939991612619,
+    "non_target": 0.1252192682602944
+  },
+  {
+    "figure": 2,
+    "key": "1/mild_AD_0",
+    "target": 0.1865854873668535,
+    "non_target": 0.3163720086533179
+  },
+  {
+    "figure": 2,
+    "key": "1/moderate_AD_0",
+    "target": 0.122036195496521,
+    "non_target": 0.169587605916996
+  },
+  {
+    "figure": 2,
+    "key": "2/HC_0",
+    "target": 0.3137348688194109,
+    "non_target": 0.4731832029256044
+  },
+  {
+    "figure": 2,
+    "key": "2/HC_1",
+    "target": 0.1485668449788377,
+    "non_target": 0.2936178021203093
+  },
+  {
+    "figure": 2,
+    "key": "2/MCI_0",
+    "target": 0.2315636756756154,
+    "non_target": 0.3682588707285856
+  },
+  {
+    "figure": 2,
+    "key": "2/MCI_1",
+    "target": 0.0819309137079544,
+    "non_target": 0.1314425658939603
+  },
+  {
+    "figure": 2,
+    "key": "2/mild_AD_0",
+    "target": 0.256787801629212,
+    "non_target": 0.3783689155287907
+  },
+  {
+    "figure": 2,
+    "key": "2/moderate_AD_0",
+    "target": 0.1196320098301439,
+    "non_target": 0.1660403978174446
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_120s/HC proximity",
+    "rank": 37,
+    "pool_n": 42,
+    "normalized": 0.8780487804878049
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_120s/Corrected composite",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_120s/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_120s/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_120s/PLV 10 Hz",
+    "rank": 4,
+    "pool_n": 9,
+    "normalized": 0.375
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_60s/HC proximity",
+    "rank": 39,
+    "pool_n": 42,
+    "normalized": 0.926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_60s/Corrected composite",
+    "rank": 6,
+    "pool_n": 42,
+    "normalized": 0.12195121951219512
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_60s/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_60s/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_06992a870751__single_60s/PLV 10 Hz",
+    "rank": 5,
+    "pool_n": 9,
+    "normalized": 0.5
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 38,
+    "pool_n": 42,
+    "normalized": 0.9024390243902439
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_60s/HC proximity",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_60s/Corrected composite",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_60s/No online gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_60s/No all gamma",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_2eb348a0ebac__single_60s/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 15,
+    "pool_n": 42,
+    "normalized": 0.34146341463414637
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__single_60s/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__single_60s/Corrected composite",
+    "rank": 17,
+    "pool_n": 42,
+    "normalized": 0.3902439024390244
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__single_60s/No online gamma",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_54eb3d382e15__single_60s/No all gamma",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 23,
+    "pool_n": 42,
+    "normalized": 0.5365853658536586
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 14,
+    "pool_n": 42,
+    "normalized": 0.3170731707317073
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 38,
+    "pool_n": 42,
+    "normalized": 0.9024390243902439
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 27,
+    "pool_n": 42,
+    "normalized": 0.6341463414634146
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 27,
+    "pool_n": 42,
+    "normalized": 0.6341463414634146
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 10,
+    "pool_n": 42,
+    "normalized": 0.21951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 25,
+    "pool_n": 42,
+    "normalized": 0.5853658536585366
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 25,
+    "pool_n": 42,
+    "normalized": 0.5853658536585366
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_120s/HC proximity",
+    "rank": 24,
+    "pool_n": 42,
+    "normalized": 0.5609756097560976
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_120s/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_120s/No online gamma",
+    "rank": 32,
+    "pool_n": 42,
+    "normalized": 0.7560975609756098
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_120s/No all gamma",
+    "rank": 35,
+    "pool_n": 42,
+    "normalized": 0.8292682926829268
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_60s/HC proximity",
+    "rank": 21,
+    "pool_n": 42,
+    "normalized": 0.4878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_60s/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_60s/No online gamma",
+    "rank": 34,
+    "pool_n": 42,
+    "normalized": 0.8048780487804879
+  },
+  {
+    "figure": 3,
+    "key": "Development/HC/INPUT_7ac9990da817__single_60s/No all gamma",
+    "rank": 39,
+    "pool_n": 42,
+    "normalized": 0.926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_60s/HC proximity",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_60s/Corrected composite",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_60s/No online gamma",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_60s/No all gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_2eb348a0ebac__single_60s/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_120s/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_120s/Corrected composite",
+    "rank": 18,
+    "pool_n": 42,
+    "normalized": 0.4146341463414634
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_120s/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_120s/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_60s/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_60s/Corrected composite",
+    "rank": 16,
+    "pool_n": 42,
+    "normalized": 0.36585365853658536
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_60s/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_54eb3d382e15__single_60s/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 11,
+    "pool_n": 42,
+    "normalized": 0.24390243902439024
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 7,
+    "pool_n": 42,
+    "normalized": 0.14634146341463414
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 22,
+    "pool_n": 42,
+    "normalized": 0.5121951219512195
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 19,
+    "pool_n": 42,
+    "normalized": 0.43902439024390244
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_60s/HC proximity",
+    "rank": 10,
+    "pool_n": 42,
+    "normalized": 0.21951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_60s/Corrected composite",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_60s/No online gamma",
+    "rank": 23,
+    "pool_n": 42,
+    "normalized": 0.5365853658536586
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_60s/No all gamma",
+    "rank": 20,
+    "pool_n": 42,
+    "normalized": 0.4634146341463415
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_5e4acc0b046b__single_60s/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 27,
+    "pool_n": 42,
+    "normalized": 0.6341463414634146
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 11,
+    "pool_n": 42,
+    "normalized": 0.24390243902439024
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 26,
+    "pool_n": 42,
+    "normalized": 0.6097560975609756
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 26,
+    "pool_n": 42,
+    "normalized": 0.6097560975609756
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/HC/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 25,
+    "pool_n": 42,
+    "normalized": 0.5853658536585366
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 12,
+    "pool_n": 42,
+    "normalized": 0.2682926829268293
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 9,
+    "pool_n": 42,
+    "normalized": 0.1951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 7,
+    "pool_n": 42,
+    "normalized": 0.14634146341463414
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_60s/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_60s/Corrected composite",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_60s/No online gamma",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_60s/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_5e4acc0b046b__single_60s/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 6,
+    "pool_n": 42,
+    "normalized": 0.12195121951219512
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 12,
+    "pool_n": 42,
+    "normalized": 0.2682926829268293
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__single_120s/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__single_120s/Corrected composite",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__single_120s/No online gamma",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_7ac9990da817__single_120s/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/MCI/INPUT_c6eacce762bc__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 15,
+    "pool_n": 42,
+    "normalized": 0.34146341463414637
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 6,
+    "pool_n": 42,
+    "normalized": 0.12195121951219512
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__repeated_3x60s_on_30s_off/PLV 10 Hz",
+    "rank": 5,
+    "pool_n": 9,
+    "normalized": 0.5
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__single_60s/HC proximity",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__single_60s/Corrected composite",
+    "rank": 13,
+    "pool_n": 42,
+    "normalized": 0.2926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__single_60s/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__single_60s/No all gamma",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_06992a870751__single_60s/PLV 10 Hz",
+    "rank": 6,
+    "pool_n": 9,
+    "normalized": 0.625
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 7,
+    "pool_n": 42,
+    "normalized": 0.14634146341463414
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 5,
+    "pool_n": 42,
+    "normalized": 0.0975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 26,
+    "pool_n": 42,
+    "normalized": 0.6097560975609756
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 20,
+    "pool_n": 42,
+    "normalized": 0.4634146341463415
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 17,
+    "pool_n": 42,
+    "normalized": 0.3902439024390244
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 23,
+    "pool_n": 42,
+    "normalized": 0.5365853658536586
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 9,
+    "pool_n": 42,
+    "normalized": 0.1951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 12,
+    "pool_n": 42,
+    "normalized": 0.2682926829268293
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 15,
+    "pool_n": 42,
+    "normalized": 0.34146341463414637
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_120s/HC proximity",
+    "rank": 10,
+    "pool_n": 42,
+    "normalized": 0.21951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_120s/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_120s/No online gamma",
+    "rank": 16,
+    "pool_n": 42,
+    "normalized": 0.36585365853658536
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_120s/No all gamma",
+    "rank": 20,
+    "pool_n": 42,
+    "normalized": 0.4634146341463415
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_60s/HC proximity",
+    "rank": 12,
+    "pool_n": 42,
+    "normalized": 0.2682926829268293
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_60s/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_60s/No online gamma",
+    "rank": 22,
+    "pool_n": 42,
+    "normalized": 0.5121951219512195
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/MCI/INPUT_7ac9990da817__single_60s/No all gamma",
+    "rank": 28,
+    "pool_n": 42,
+    "normalized": 0.6585365853658537
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_247fa7a41115__single_60s/HC proximity",
+    "rank": 30,
+    "pool_n": 42,
+    "normalized": 0.7073170731707317
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_247fa7a41115__single_60s/Corrected composite",
+    "rank": 19,
+    "pool_n": 42,
+    "normalized": 0.43902439024390244
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_247fa7a41115__single_60s/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_247fa7a41115__single_60s/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_60s/HC proximity",
+    "rank": 42,
+    "pool_n": 42,
+    "normalized": 1.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_60s/Corrected composite",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_60s/No online gamma",
+    "rank": 41,
+    "pool_n": 42,
+    "normalized": 0.975609756097561
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_60s/No all gamma",
+    "rank": 40,
+    "pool_n": 42,
+    "normalized": 0.9512195121951219
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_2eb348a0ebac__single_60s/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_54eb3d382e15__single_60s/HC proximity",
+    "rank": 28,
+    "pool_n": 42,
+    "normalized": 0.6585365853658537
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_54eb3d382e15__single_60s/Corrected composite",
+    "rank": 18,
+    "pool_n": 42,
+    "normalized": 0.4146341463414634
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_54eb3d382e15__single_60s/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_54eb3d382e15__single_60s/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 4,
+    "pool_n": 42,
+    "normalized": 0.07317073170731707
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 28,
+    "pool_n": 42,
+    "normalized": 0.6585365853658537
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 25,
+    "pool_n": 42,
+    "normalized": 0.5853658536585366
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 7,
+    "pool_n": 42,
+    "normalized": 0.14634146341463414
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 7,
+    "pool_n": 42,
+    "normalized": 0.14634146341463414
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 29,
+    "pool_n": 42,
+    "normalized": 0.6829268292682927
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 26,
+    "pool_n": 42,
+    "normalized": 0.6097560975609756
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 13,
+    "pool_n": 42,
+    "normalized": 0.2926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 27,
+    "pool_n": 42,
+    "normalized": 0.6341463414634146
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 27,
+    "pool_n": 42,
+    "normalized": 0.6341463414634146
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_6015aecbcb0d__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 5,
+    "pool_n": 9,
+    "normalized": 0.5
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 13,
+    "pool_n": 42,
+    "normalized": 0.2926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 17,
+    "pool_n": 42,
+    "normalized": 0.3902439024390244
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 36,
+    "pool_n": 42,
+    "normalized": 0.8536585365853658
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__single_120s/HC proximity",
+    "rank": 11,
+    "pool_n": 42,
+    "normalized": 0.24390243902439024
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__single_120s/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__single_120s/No online gamma",
+    "rank": 35,
+    "pool_n": 42,
+    "normalized": 0.8292682926829268
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_7ac9990da817__single_120s/No all gamma",
+    "rank": 34,
+    "pool_n": 42,
+    "normalized": 0.8048780487804879
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_b88e224f623e__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_b88e224f623e__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 22,
+    "pool_n": 42,
+    "normalized": 0.5121951219512195
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_b88e224f623e__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 24,
+    "pool_n": 42,
+    "normalized": 0.5609756097560976
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_b88e224f623e__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 28,
+    "pool_n": 42,
+    "normalized": 0.6585365853658537
+  },
+  {
+    "figure": 3,
+    "key": "Development/AD/INPUT_b88e224f623e__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 8,
+    "pool_n": 9,
+    "normalized": 0.875
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__repeated_3x60s_on_30s_off/PLV 10 Hz",
+    "rank": 3,
+    "pool_n": 9,
+    "normalized": 0.25
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_120s/HC proximity",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_120s/Corrected composite",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_120s/No online gamma",
+    "rank": 2,
+    "pool_n": 42,
+    "normalized": 0.024390243902439025
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_120s/No all gamma",
+    "rank": 1,
+    "pool_n": 42,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_120s/PLV 10 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_60s/HC proximity",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_60s/Corrected composite",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_60s/No online gamma",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_60s/No all gamma",
+    "rank": 3,
+    "pool_n": 42,
+    "normalized": 0.04878048780487805
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_2eb348a0ebac__single_60s/PLV 10 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/HC proximity",
+    "rank": 9,
+    "pool_n": 42,
+    "normalized": 0.1951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/Corrected composite",
+    "rank": 10,
+    "pool_n": 42,
+    "normalized": 0.21951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No online gamma",
+    "rank": 8,
+    "pool_n": 42,
+    "normalized": 0.17073170731707318
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/No all gamma",
+    "rank": 9,
+    "pool_n": 42,
+    "normalized": 0.1951219512195122
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__repeated_3x60s_on_30s_off/PLV 40 Hz",
+    "rank": 2,
+    "pool_n": 9,
+    "normalized": 0.125
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__single_120s/HC proximity",
+    "rank": 12,
+    "pool_n": 42,
+    "normalized": 0.2682926829268293
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__single_120s/Corrected composite",
+    "rank": 11,
+    "pool_n": 42,
+    "normalized": 0.24390243902439024
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__single_120s/No online gamma",
+    "rank": 13,
+    "pool_n": 42,
+    "normalized": 0.2926829268292683
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__single_120s/No all gamma",
+    "rank": 11,
+    "pool_n": 42,
+    "normalized": 0.24390243902439024
+  },
+  {
+    "figure": 3,
+    "key": "Confirmation/AD/INPUT_5e4acc0b046b__single_120s/PLV 40 Hz",
+    "rank": 1,
+    "pool_n": 9,
+    "normalized": 0.0
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/HC_0",
+    "values": [
+      0.33322893409774,
+      0.318966891486,
+      7.7472107556462095,
+      7.51148905863406,
+      2.38612113604383
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/HC_1",
+    "values": [
+      0.0,
+      0.0,
+      7.23204579740173,
+      0.20169361757208,
+      18.73578745465326
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/MCI_0",
+    "values": [
+      5.908702537509701,
+      2.33032331513685,
+      99.8326950902623,
+      99.34669044893279,
+      79.5324230216996
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/MCI_1",
+    "values": [
+      53.11626457559338,
+      25.41797749554457,
+      27.57229224907245,
+      12.796047669762109,
+      21.25670679527867
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/mild_AD_0",
+    "values": [
+      8.46478361253209,
+      0.0,
+      81.77656551026938,
+      81.77656551026938,
+      69.6393936576936
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/shortlist_scaled/moderate_AD_0",
+    "values": [
+      15.99815688489098,
+      11.19946562748846,
+      97.57535910562248,
+      97.57535910562248,
+      78.61181139724398
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/HC_0",
+    "values": [
+      1.6290937363781701,
+      0.0,
+      0.79444588855979,
+      0.79444588855979,
+      30.09348750597896
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/HC_1",
+    "values": [
+      11.92061897571412,
+      4.56383345794001,
+      7.3567855177741,
+      0.0,
+      32.70243846348288
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/MCI_0",
+    "values": [
+      10.47660279386842,
+      0.0,
+      4.41093650511994,
+      0.0,
+      34.50712674439136
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/MCI_1",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      39.220235255414806
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/mild_AD_0",
+    "values": [
+      20.7124626695403,
+      8.881344015031239,
+      12.561781474544128,
+      4.83174121510584,
+      34.85537100347534
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/shortlist_scaled/moderate_AD_0",
+    "values": [
+      12.910913719747269,
+      0.0,
+      3.72672403508409,
+      0.0,
+      36.33417137543059
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/HC_0",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      32.062111636382966
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/HC_1",
+    "values": [
+      13.40835943474957,
+      0.99817245449927,
+      0.99817245449927,
+      0.99817245449927,
+      34.57704997155431
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/MCI_0",
+    "values": [
+      6.20489492940214,
+      0.0,
+      1.25840097015417,
+      1.25840097015417,
+      32.85262354989654
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/MCI_1",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      43.54176335935378
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/mild_AD_0",
+    "values": [
+      8.98316225161864,
+      0.0,
+      4.09365351854075,
+      0.0,
+      33.93685604531545
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/shortlist_scaled/moderate_AD_0",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      31.07587016750125
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/HC_0",
+    "values": [
+      0.33322893409774,
+      0.33322893409774,
+      7.7472107556462095,
+      7.51148905863406,
+      11.266426305801
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/HC_1",
+    "values": [
+      0.0,
+      0.38112709060723,
+      7.23204579740173,
+      0.20169361757208,
+      28.21799867137733
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/MCI_0",
+    "values": [
+      5.908702537509701,
+      5.908702537509701,
+      99.8326950902623,
+      99.34669044893279,
+      88.44919308131087
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/MCI_1",
+    "values": [
+      53.11626457559338,
+      53.11626457559338,
+      27.57229224907245,
+      33.05782837587434,
+      33.17947017562704
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/mild_AD_0",
+    "values": [
+      8.46478361253209,
+      8.46478361253209,
+      81.77656551026938,
+      81.77656551026938,
+      78.53612147512663
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "HC proximity/locked_scaled/moderate_AD_0",
+    "values": [
+      15.99815688489098,
+      15.99815688489098,
+      97.57535910562248,
+      97.57535910562248,
+      87.04381619979432
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/HC_0",
+    "values": [
+      1.6290937363781701,
+      1.6290937363781701,
+      0.79444588855979,
+      0.79444588855979,
+      54.23564970775341
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/HC_1",
+    "values": [
+      11.92061897571412,
+      11.92061897571412,
+      7.3567855177741,
+      11.92061897571412,
+      55.61194568195001
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/MCI_0",
+    "values": [
+      10.47660279386842,
+      10.47660279386842,
+      4.41093650511994,
+      10.47660279386842,
+      56.77589005445465
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/MCI_1",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      59.31606181382389
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/mild_AD_0",
+    "values": [
+      20.7124626695403,
+      20.7124626695403,
+      12.561781474544128,
+      16.61138427446953,
+      57.323402877949235
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "10 Hz locking/locked_scaled/moderate_AD_0",
+    "values": [
+      12.910913719747269,
+      12.910913719747269,
+      3.72672403508409,
+      12.910913719747269,
+      58.59049688804414
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/HC_0",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      55.560342061673076
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/HC_1",
+    "values": [
+      13.40835943474957,
+      13.40835943474957,
+      0.99817245449927,
+      0.99817245449927,
+      57.134523528317416
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/MCI_0",
+    "values": [
+      6.20489492940214,
+      6.20489492940214,
+      1.25840097015417,
+      1.25840097015417,
+      56.120754011360674
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/MCI_1",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      62.89617772129207
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/mild_AD_0",
+    "values": [
+      8.98316225161864,
+      8.98316225161864,
+      4.09365351854075,
+      8.98316225161864,
+      56.8075709550734
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 4,
+    "key": "40 Hz locking/locked_scaled/moderate_AD_0",
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      53.789210784616635
+    ],
+    "policies": [
+      "Fast Top1",
+      "Top2 + reference",
+      "Development-fixed candidate",
+      "Fixed pair + reference",
+      "Original random"
+    ]
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/shared/Fast Top1",
+    "cost_percent": 51.490029205371215,
+    "locked_loss_percent": 0.27678310735861
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/shared/Top2 + reference",
+    "cost_percent": 59.954890746248054,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/shared/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 51.46145157568871
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/shared/Fixed pair + reference",
+    "cost_percent": 8.291785424938356,
+    "locked_loss_percent": 49.225444006504546
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/shared/Fast Top1",
+    "cost_percent": 51.62868604479206,
+    "locked_loss_percent": 0.01092550829988
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/shared/Top2 + reference",
+    "cost_percent": 85.15270421535692,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/shared/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 1.33037626153547
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/shared/Fixed pair + reference",
+    "cost_percent": 31.818754220980555,
+    "locked_loss_percent": 0.08003860452988999
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/shared/Fast Top1",
+    "cost_percent": 51.34597437053049,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/shared/Top2 + reference",
+    "cost_percent": 84.79987922621518,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/shared/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/shared/Fixed pair + reference",
+    "cost_percent": 33.40440787364013,
+    "locked_loss_percent": 0.0
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/cross/Fast Top1",
+    "cost_percent": 51.490029205371215,
+    "locked_loss_percent": 13.97018942410398
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/cross/Top2 + reference",
+    "cost_percent": 59.53810398768875,
+    "locked_loss_percent": 14.03371060587186
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/cross/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 53.62269475137909
+  },
+  {
+    "figure": 5,
+    "key": "HC proximity/cross/Fixed pair + reference",
+    "cost_percent": 8.291785424938356,
+    "locked_loss_percent": 53.24493768615085
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/cross/Fast Top1",
+    "cost_percent": 51.62868604479206,
+    "locked_loss_percent": 9.608281982541381
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/cross/Top2 + reference",
+    "cost_percent": 84.71529080131042,
+    "locked_loss_percent": 9.608281982541381
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/cross/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 4.80844557018034
+  },
+  {
+    "figure": 5,
+    "key": "10 Hz locking/cross/Fixed pair + reference",
+    "cost_percent": 31.818754220980555,
+    "locked_loss_percent": 8.78566094205985
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/cross/Fast Top1",
+    "cost_percent": 51.34597437053049,
+    "locked_loss_percent": 4.76606943596172
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/cross/Top2 + reference",
+    "cost_percent": 83.90164820175427,
+    "locked_loss_percent": 4.76606943596172
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/cross/Development-fixed candidate",
+    "cost_percent": 0.0,
+    "locked_loss_percent": 1.05837115719903
+  },
+  {
+    "figure": 5,
+    "key": "40 Hz locking/cross/Fixed pair + reference",
+    "cost_percent": 33.40440787364013,
+    "locked_loss_percent": 1.8732892793786802
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/HC_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/HC_1",
+    "original": 4.56383345794001,
+    "common52": 5.99421883871509
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/MCI_0",
+    "original": 0.0,
+    "common52": 4.38220841927887
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/MCI_1",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/mild_AD_0",
+    "original": 8.881344015031239,
+    "common52": 9.100482913553929
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/shortlist_scaled/moderate_AD_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/HC_0",
+    "original": 1.6290937363781701,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/HC_1",
+    "original": 11.92061897571412,
+    "common52": 16.47832674217508
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/MCI_0",
+    "original": 10.47660279386842,
+    "common52": 15.957062680643011
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/MCI_1",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/mild_AD_0",
+    "original": 20.7124626695403,
+    "common52": 20.49310584127727
+  },
+  {
+    "figure": "S2",
+    "key": "10 Hz locking/locked_scaled/moderate_AD_0",
+    "original": 12.910913719747269,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/HC_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/HC_1",
+    "original": 0.99817245449927,
+    "common52": 15.081924580403319
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/MCI_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/MCI_1",
+    "original": 0.0,
+    "common52": 48.004875671432615
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/mild_AD_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/shortlist_scaled/moderate_AD_0",
+    "original": 0.0,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/HC_0",
+    "original": 0.0,
+    "common52": 6.61768300617232
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/HC_1",
+    "original": 13.40835943474957,
+    "common52": 23.2189676443615
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/MCI_0",
+    "original": 6.20489492940214,
+    "common52": 6.22845032185916
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/MCI_1",
+    "original": 0.0,
+    "common52": 48.004875671432615
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/mild_AD_0",
+    "original": 8.98316225161864,
+    "common52": 0.0
+  },
+  {
+    "figure": "S2",
+    "key": "40 Hz locking/locked_scaled/moderate_AD_0",
+    "original": 0.0,
+    "common52": 0.0
+  }
+]

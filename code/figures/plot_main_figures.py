@@ -24,7 +24,7 @@ ARGS = ap.parse_args()
 OUT_DIR = ARGS.out
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# Classic Academic HBM Palette
+# Figure color palette
 BLACK   = '#111111'
 DARK    = '#333333'
 GRAY    = '#666666'

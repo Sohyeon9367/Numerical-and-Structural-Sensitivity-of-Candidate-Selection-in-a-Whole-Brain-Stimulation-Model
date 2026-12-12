@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the accompanying Human Brain Mapping Technical Report."
+message: "If you use this code or data, please cite this repository."
 title: "Numerical and structural sensitivity of candidate selection in a whole-brain stimulation model"
 type: software
 authors:

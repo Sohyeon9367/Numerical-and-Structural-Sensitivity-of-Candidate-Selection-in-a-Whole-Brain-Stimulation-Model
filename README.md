@@ -1,6 +1,6 @@
 # Numerical and Structural Sensitivity of Candidate Selection in a Whole-Brain Stimulation Model
 
-Public data and code repository accompanying the *Human Brain Mapping* Technical Report:
+Public repository for the data and code accompanying the manuscript.
 
 > **Numerical and structural sensitivity of candidate selection in a whole-brain stimulation model**  
 > So-Hyeon Yoo, Hyang-Sook Hoe*

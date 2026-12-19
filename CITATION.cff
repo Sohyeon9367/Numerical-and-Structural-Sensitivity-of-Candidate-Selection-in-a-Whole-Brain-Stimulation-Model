@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite this repository."
-title: "Numerical and structural sensitivity of candidate selection in a whole-brain stimulation model"
+title: "Assessing the reliability of two-stage screening for brain stimulation protocols in a stochastic whole-brain model"
 type: software
 authors:
   - family-names: "Yoo"
@@ -10,8 +10,6 @@ authors:
     given-names: "Hyang-Sook"
 license: MIT
 repository-code: "https://github.com/Sohyeon9367/Numerical-and-Structural-Sensitivity-of-Candidate-Selection-in-a-Whole-Brain-Stimulation-Model"
-version: "1.0.0"
-date-released: "2026-11-27"
 keywords:
   - whole-brain modeling
   - brain stimulation

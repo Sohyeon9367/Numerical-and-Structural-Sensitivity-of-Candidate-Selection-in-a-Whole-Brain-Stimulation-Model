@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2] / 'data' / 'D3_structural_sensitivity'
 PERM = np.asarray(json.loads((ROOT / 'PERMUTATION.json').read_text()), dtype=int)
 
 def transform(matrix, variant):

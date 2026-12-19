@@ -5,7 +5,7 @@ import numpy as np
 from scipy import signal
 import stim_worker as S
 
-CHANNELS=json.loads((Path(__file__).resolve().parent/'inputs/channels.json').read_text())
+CHANNELS=json.loads((S.D1/'channels.json').read_text())
 ROIS={k:[CHANNELS.index(c) for c in v] for k,v in {'frontal':['F3','F4'],'posterior':['P3','Pz','P4'],'occipital':['O1','O2']}.items()}
 
 def powers(q):

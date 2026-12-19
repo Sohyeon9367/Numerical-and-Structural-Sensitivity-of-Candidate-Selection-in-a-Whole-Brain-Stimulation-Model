@@ -5,3 +5,7 @@ __pycache__/
 Thumbs.db
 .mplconfig/
 *.tmp
+/results/
+.numba_cache_isolated/
+*.nbc
+*.nbi

@@ -10,7 +10,7 @@ from statsmodels.stats.diagnostic import het_breuschpagan
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 from sklearn.model_selection import StratifiedKFold,KFold,LeaveOneGroupOut
 from analyze_development import fit_predict,SEED
-H=Path(__file__).resolve().parent;O=H/'multicenter_results';FEATURES=['negative_log_theta_alpha','logit_alpha']
+H=Path(__file__).resolve().parent;O=H.parents[1]/'results'/'multicenter';FEATURES=['negative_log_theta_alpha','logit_alpha']
 def nuis(d,centers=True):
     v=[np.ones(len(d)),d.age_numeric.to_numpy(float),d.male.to_numpy(float),d.education_numeric.to_numpy(float)]
     if d.diagnostic.nunique()>1:v.append((d.diagnostic=='MCI').to_numpy(float))
@@ -55,7 +55,8 @@ def prediction(d,logo=False):
                 yy=q.observed.to_numpy();pp=q.prediction.to_numpy();summ.append(dict(scheme=scheme,center=center,model=model,n=len(q),rmse=float(np.sqrt(np.mean((pp-yy)**2))),mae=float(abs(pp-yy).mean()),r2=float(1-np.square(pp-yy).sum()/np.square(yy-yy.mean()).sum())))
     return out,summ,coefs,dict(scheme=scheme,folds=foldmeta)
 def main():
-    path=O/'participant_table.csv';before=hashlib.sha256(path.read_bytes()).hexdigest();data=pd.read_csv(path);d=data[data.complete_case&data.diagnostic.isin(['AD','MCI'])].reset_index(drop=True)
+    O.mkdir(parents=True,exist_ok=True)
+    path=H.parents[1]/'data/D4_clinical_transfer/multicenter_participant_table.csv';before=hashlib.sha256(path.read_bytes()).hexdigest();data=pd.read_csv(path);d=data[data.complete_case&data.diagnostic.isin(['AD','MCI'])].reset_index(drop=True)
     assert d.participant_id.is_unique and d.global_subject_id.is_unique
     rows=[];diagnostics=[]
     for label,pop in [('AD+MCI',d),('AD',d[d.diagnostic=='AD']),('MCI',d[d.diagnostic=='MCI'])]:
@@ -75,6 +76,6 @@ def main():
         p,s,b,f=prediction(d,logo);p.to_csv(O/('LOCO_predictions.csv' if logo else 'OOF_predictions.csv'),index=False);summaries.extend(s);coefs.extend(b);schemes.append(f)
     pd.DataFrame(summaries).to_csv(O/'prediction_summary.csv',index=False);pd.DataFrame(coefs).to_csv(O/'ridge_fold_coefficients.csv',index=False);(O/'fold_audit.json').write_text(json.dumps(schemes,indent=2))
     assert before==hashlib.sha256(path.read_bytes()).hexdigest()
-    summary=dict(status='completed',n_primary=len(d),primary_population_counts=d.diagnostic.value_counts().to_dict(),n_centers=d.center.nunique(),participant_table_sha256=before,plan_sha256=hashlib.sha256((H/'MULTICENTER_PLAN.txt').read_bytes()).hexdigest(),epochs_as_independent_units=False,new_score_deployed=False,stimulation_response_validated=False,original_manuscript_modified=False)
+    summary=dict(status='completed',n_primary=len(d),primary_population_counts=d.diagnostic.value_counts().to_dict(),n_centers=d.center.nunique(),participant_table_sha256=before,epochs_as_independent_units=False,new_score_deployed=False,stimulation_response_validated=False,original_manuscript_modified=False)
     (O/'analysis_summary.json').write_text(json.dumps(summary,indent=2));print(results.to_string(index=False));print(pd.DataFrame(summaries).query("center=='ALL'").to_string(index=False))
 if __name__=='__main__':main()

@@ -4,7 +4,7 @@ This repository contains original code and synthetic simulation outputs alongsid
 
 1. **SimNIBS Ernie Extended v1.0 Head Model (Derived Electric-Field Vectors)**
    - Citation: Van Hoornweder, S., Cappozzo, V., De Herde, L., Puonti, O., Siebner, H. R., Meesen, R. L. J., & Thielscher, A. (2024). Head and shoulders—The impact of an extended head model on the simulation and optimization of transcranial electric stimulation. *Imaging Neuroscience*, 2, imag-2-00379. https://doi.org/10.1162/imag_a_00379
-   - Terms: Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0). Native head meshes and the full finite-element field collection are excluded from this repository.
+   - Terms: Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0). The 76-node electrical input vectors in data/D1_model_and_cohorts/regional_inputs.json were sampled from simulated fields on this template and normalized for the model. These derived values retain CC BY-NC 4.0 terms (https://creativecommons.org/licenses/by-nc/4.0/). The native head meshes and full finite-element fields are excluded.
 
 2. **SimNIBS Software**
    - Citation: Saturnino, G. B., Puonti, O., Nielsen, J. D., Antonenko, D., Madsen, K. H., & Thielscher, A. (2019). SimNIBS 2.1: A comprehensive pipeline for individualized electric field modelling for transcranial brain stimulation. https://doi.org/10.1007/978-3-030-21293-3_1

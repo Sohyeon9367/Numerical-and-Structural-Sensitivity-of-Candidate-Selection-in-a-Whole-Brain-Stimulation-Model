@@ -8,17 +8,15 @@ import hashlib,json,sys
 import numpy as np
 import pandas as pd
 
-H=Path(__file__).resolve().parents[1]
-O=H/'analysis/score_interpretability';O.mkdir(exist_ok=True)
+H=Path(__file__).resolve().parents[2]
+D4=H/'data/D4_clinical_transfer'
+O=H/'results/score_interpretability'
+O.mkdir(parents=True,exist_ok=True)
 REF=-1.3773487643001447
 SEED=20261109
-sources=[H/'Reproducibility/multicenter_results/participant_table.csv',
-         H/'analysis/AD_OOF_predictions.csv', H/'analysis/AD_LOCO_predictions.csv',
-         H/'Reproducibility/multicenter_results/OOF_predictions.csv',
-         H/'Reproducibility/multicenter_results/LOCO_predictions.csv',
-         H/'Reproducibility/analyze_development.py',
-         H/'Reproducibility/analyze_multicenter.py',
-         H/'Reproducibility/RESULT_FILE_INDEX.csv']
+sources=[D4/name for name in (
+    'multicenter_participant_table.csv', 'AD_OOF_predictions.csv', 'AD_LOCO_predictions.csv',
+    'multicenter_OOF_predictions.csv', 'multicenter_LOCO_predictions.csv')]
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 hashes={str(p.relative_to(H)):sha(p) for p in sources}
 plan={'status':'exploratory and post hoc; requested after established results were inspected',
